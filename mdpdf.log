@@ -1,0 +1,1360 @@
+    INFO: 2026-04-06 13:15:15,428:               log.py:   20: Logging to /Users/karthikeyananil/Downloads/Context files/context files/mdpdf.log
+   DEBUG: 2026-04-06 13:15:15,428:               cli.py:  103: /Users/karthikeyananil/.gemini/antigravity/brain/61fef1fa-e219-4481-b1b0-179e4094a42e/japan_luxury_itinerary.md
+    INFO: 2026-04-06 13:15:15,429:         converter.py:   14: /Users/karthikeyananil/.gemini/antigravity/brain/61fef1fa-e219-4481-b1b0-179e4094a42e/japan_luxury_itinerary.md
+   DEBUG: 2026-04-06 13:15:15,441:      pdf_renderer.py:  470: printSegment: 🇯🇵 The Ultimate 20-Day Japan Ultra-Luxury Experience
+   DEBUG: 2026-04-06 13:15:15,574:      pdf_renderer.py:  470: printSegment: 7 People · Trivandrum → Japan → Trivandrum · Private Jet vs First Class
+   DEBUG: 2026-04-06 13:15:15,576:      pdf_renderer.py:  470: printSegment: 🗺️ Route Overview
+   DEBUG: 2026-04-06 13:15:15,704:      pdf_renderer.py:  470: printSegment: Province 1: TOKYO + HAKONE           (Days 1–5)   → Urban luxury + Mt.
+   DEBUG: 2026-04-06 13:15:15,715:      pdf_renderer.py:  470: printSegment: Fuji
+   DEBUG: 2026-04-06 13:15:15,716:      pdf_renderer.py:  470: printSegment: Province 2: KYOTO + OSAKA            (Days 6–10)  → Culture + Food
+   DEBUG: 2026-04-06 13:15:15,716:      pdf_renderer.py:  470: printSegment: capital
+   DEBUG: 2026-04-06 13:15:15,717:      pdf_renderer.py:  470: printSegment: Province 3: HOKKAIDO (Niseko/Furano) (Days 11–15) → Nature + Wilderness
+   DEBUG: 2026-04-06 13:15:15,718:      pdf_renderer.py:  470: printSegment: Province 4: OKINAWA                  (Days 16–20) → Tropical paradise
+   DEBUG: 2026-04-06 13:15:15,718:      pdf_renderer.py:  470: printSegment: graph LR
+   DEBUG: 2026-04-06 13:15:15,719:      pdf_renderer.py:  470: printSegment:     A["🛫 Trivandrum"] --> B["🏙️ Tokyo & Hakone<br/>Days 1-5"]
+   DEBUG: 2026-04-06 13:15:15,844:      pdf_renderer.py:  470: printSegment:     B --> C["⛩️ Kyoto & Osaka<br/>Days 6-10"]
+   DEBUG: 2026-04-06 13:15:15,845:      pdf_renderer.py:  470: printSegment:     C --> D["🏔️ Hokkaido<br/>Days 11-15"]
+   DEBUG: 2026-04-06 13:15:15,845:      pdf_renderer.py:  470: printSegment:     D --> E["🏝️ Okinawa<br/>Days 16-20"]
+   DEBUG: 2026-04-06 13:15:15,846:      pdf_renderer.py:  470: printSegment:     E --> F["🛬 Trivandrum"]
+   DEBUG: 2026-04-06 13:15:15,973:      pdf_renderer.py:  470: printSegment: ✈️ FLIGHT OPTIONS: Private Jet vs First Class
+   DEBUG: 2026-04-06 13:15:15,974:      pdf_renderer.py:  470: printSegment: Option A: Private Jet (Gulfstream G650ER / Bombardier Global 7500)
+   DEBUG: 2026-04-06 13:15:15,975:      pdf_renderer.py:  470: printSegment: | Leg | Route | Distance | Duration | Estimated Cost |
+   DEBUG: 2026-04-06 13:15:15,976:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:15,977:      pdf_renderer.py:  470: printSegment: |---|---|---|---|---|
+   DEBUG: 2026-04-06 13:15:15,977:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:15,978:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:15,978:      pdf_renderer.py:  470: printSegment: Leg 1
+   DEBUG: 2026-04-06 13:15:15,981:      pdf_renderer.py:  470: printSegment:  | Trivandrum → Tokyo Haneda | ~6,800 km
+   DEBUG: 2026-04-06 13:15:15,990:      pdf_renderer.py:  470: printSegment: | ~9-10 hrs (1 fuel stop) | 
+   DEBUG: 2026-04-06 13:15:15,991:      pdf_renderer.py:  470: printSegment: $180,000 – $250,000
+   DEBUG: 2026-04-06 13:15:16,000:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,000:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,001:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,001:      pdf_renderer.py:  470: printSegment: Leg 2
+   DEBUG: 2026-04-06 13:15:16,002:      pdf_renderer.py:  470: printSegment:  | Tokyo → Sapporo (Hokkaido) | ~830 km | ~1.5 hrs | 
+   DEBUG: 2026-04-06 13:15:16,002:      pdf_renderer.py:  470: printSegment: $25,000 –
+   DEBUG: 2026-04-06 13:15:16,003:      pdf_renderer.py:  470: printSegment: $35,000
+   DEBUG: 2026-04-06 13:15:16,003:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,004:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,004:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,005:      pdf_renderer.py:  470: printSegment: Leg 3
+   DEBUG: 2026-04-06 13:15:16,005:      pdf_renderer.py:  470: printSegment:  | Sapporo → Naha (Okinawa) | ~2,400 km | ~3.5 hrs | 
+   DEBUG: 2026-04-06 13:15:16,006:      pdf_renderer.py:  470: printSegment: $45,000 – $60,000
+   DEBUG: 2026-04-06 13:15:16,007:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,007:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,008:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,008:      pdf_renderer.py:  470: printSegment: Leg 4
+   DEBUG: 2026-04-06 13:15:16,009:      pdf_renderer.py:  470: printSegment:  | Naha → Trivandrum |
+   DEBUG: 2026-04-06 13:15:16,010:      pdf_renderer.py:  470: printSegment: ~5,500 km | ~8-9 hrs (1 fuel stop) | 
+   DEBUG: 2026-04-06 13:15:16,011:      pdf_renderer.py:  470: printSegment: $160,000 – $220,000
+   DEBUG: 2026-04-06 13:15:16,011:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,011:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,012:      pdf_renderer.py:  470: printSegment: | | | | 
+   DEBUG: 2026-04-06 13:15:16,012:      pdf_renderer.py:  470: printSegment: Total Private Jet
+   DEBUG: 2026-04-06 13:15:16,013:      pdf_renderer.py:  470: printSegment:  | 
+   DEBUG: 2026-04-06 13:15:16,013:      pdf_renderer.py:  470: printSegment: $410,000 – $565,000
+   DEBUG: 2026-04-06 13:15:16,014:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,014:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,015:      pdf_renderer.py:  470: printSegment: | | | | 
+   DEBUG: 2026-04-06 13:15:16,015:      pdf_renderer.py:  470: printSegment: In ₹
+   DEBUG: 2026-04-06 13:15:16,025:      pdf_renderer.py:  470: printSegment:  | 
+   DEBUG: 2026-04-06 13:15:16,025:      pdf_renderer.py:  470: printSegment: ₹3.4 Cr
+   DEBUG: 2026-04-06 13:15:16,026:      pdf_renderer.py:  470: printSegment: – ₹4.7 Cr
+   DEBUG: 2026-04-06 13:15:16,026:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,027:      pdf_renderer.py:  470: printSegment: [
+   DEBUG: 2026-04-06 13:15:16,027:      pdf_renderer.py:  470: printSegment: !
+   DEBUG: 2026-04-06 13:15:16,028:      pdf_renderer.py:  470: printSegment: NOTE
+   DEBUG: 2026-04-06 13:15:16,028:      pdf_renderer.py:  470: printSegment: ]
+   DEBUG: 2026-04-06 13:15:16,029:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,030:      pdf_renderer.py:  470: printSegment: G650ER seats up to 13 passengers — perfect for 7 with luxury space
+   DEBUG: 2026-04-06 13:15:16,031:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,032:      pdf_renderer.py:  470: printSegment: Includes FBO (Fixed Base Operator) handling, landing fees, crew costs, fuel
+   DEBUG: 2026-04-06 13:15:16,033:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,033:      pdf_renderer.py:  470: printSegment: Crew hotel/per diem included
+   DEBUG: 2026-04-06 13:15:16,034:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,034:      pdf_renderer.py:  470: printSegment: You clear customs on the tarmac — no airport queues, ever
+   DEBUG: 2026-04-06 13:15:16,035:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,036:      pdf_renderer.py:  470: printSegment: Charter via VistaJet, NetJets, or Jetex
+   DEBUG: 2026-04-06 13:15:16,036:      pdf_renderer.py:  470: printSegment: Option B: First Class Commercial
+   DEBUG: 2026-04-06 13:15:16,037:      pdf_renderer.py:  470: printSegment: | Leg | Route (Best Options) | Per Person | 7 People |
+   DEBUG: 2026-04-06 13:15:16,038:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,039:      pdf_renderer.py:  470: printSegment: |---|---|---|---|
+   DEBUG: 2026-04-06 13:15:16,039:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,040:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,040:      pdf_renderer.py:  470: printSegment: Outbound
+   DEBUG: 2026-04-06 13:15:16,042:      pdf_renderer.py:  470: printSegment:  | TRV → Singapore → Tokyo (Singapore
+   DEBUG: 2026-04-06 13:15:16,043:      pdf_renderer.py:  470: printSegment: Airlines Suites) | ₹4.5 – 6L | 
+   DEBUG: 2026-04-06 13:15:16,043:      pdf_renderer.py:  470: printSegment: ₹31.5 – 42L
+   DEBUG: 2026-04-06 13:15:16,044:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,045:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,045:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,046:      pdf_renderer.py:  470: printSegment: Domestic 1
+   DEBUG: 2026-04-06 13:15:16,046:      pdf_renderer.py:  470: printSegment:  | Tokyo → Sapporo (JAL First / ANA) | ₹40K – 60K | 
+   DEBUG: 2026-04-06 13:15:16,047:      pdf_renderer.py:  470: printSegment: ₹2.8 – 4.2L
+   DEBUG: 2026-04-06 13:15:16,048:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,048:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,049:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,049:      pdf_renderer.py:  470: printSegment: Domestic 2
+   DEBUG: 2026-04-06 13:15:16,051:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,051:      pdf_renderer.py:  470: printSegment: Sapporo → Okinawa (JAL First) | ₹50K – 70K | 
+   DEBUG: 2026-04-06 13:15:16,052:      pdf_renderer.py:  470: printSegment: ₹3.5 – 4.9L
+   DEBUG: 2026-04-06 13:15:16,053:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,053:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,054:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,054:      pdf_renderer.py:  470: printSegment: Return
+   DEBUG: 2026-04-06 13:15:16,055:      pdf_renderer.py:  470: printSegment:  | Okinawa → Tokyo → Singapore → TRV | ₹4.5 – 6L | 
+   DEBUG: 2026-04-06 13:15:16,056:      pdf_renderer.py:  470: printSegment: ₹31.5 – 42L
+   DEBUG: 2026-04-06 13:15:16,056:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,057:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,057:      pdf_renderer.py:  470: printSegment: | | | 
+   DEBUG: 2026-04-06 13:15:16,058:      pdf_renderer.py:  470: printSegment: Total
+   DEBUG: 2026-04-06 13:15:16,059:      pdf_renderer.py:  470: printSegment: First Class
+   DEBUG: 2026-04-06 13:15:16,060:      pdf_renderer.py:  470: printSegment:  | 
+   DEBUG: 2026-04-06 13:15:16,060:      pdf_renderer.py:  470: printSegment: ₹69L – ₹93L
+   DEBUG: 2026-04-06 13:15:16,061:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,062:      pdf_renderer.py:  470: printSegment: [
+   DEBUG: 2026-04-06 13:15:16,062:      pdf_renderer.py:  470: printSegment: !
+   DEBUG: 2026-04-06 13:15:16,063:      pdf_renderer.py:  470: printSegment: TIP
+   DEBUG: 2026-04-06 13:15:16,063:      pdf_renderer.py:  470: printSegment: ]
+   DEBUG: 2026-04-06 13:15:16,064:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,065:      pdf_renderer.py:  470: printSegment: Singapore Airlines Suites Class
+   DEBUG: 2026-04-06 13:15:16,071:      pdf_renderer.py:  470: printSegment:  (A380) is the gold standard — private enclosed suites with a
+   DEBUG: 2026-04-06 13:15:16,073:      pdf_renderer.py:  470: printSegment: double bed (on select routes). JAL First Class is legendary for its Japanese hospitality and has the
+   DEBUG: 2026-04-06 13:15:16,074:      pdf_renderer.py:  470: printSegment: best food in the sky.
+   DEBUG: 2026-04-06 13:15:16,075:      pdf_renderer.py:  470: printSegment: Flight Cost Comparison
+   DEBUG: 2026-04-06 13:15:16,076:      pdf_renderer.py:  470: printSegment: | | Private Jet | First Class |
+   DEBUG: 2026-04-06 13:15:16,076:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,077:      pdf_renderer.py:  470: printSegment: |---|---|---|
+   DEBUG: 2026-04-06 13:15:16,077:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,077:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,078:      pdf_renderer.py:  470: printSegment: Total Cost
+   DEBUG: 2026-04-06 13:15:16,078:      pdf_renderer.py:  470: printSegment:  | 
+   DEBUG: 2026-04-06 13:15:16,079:      pdf_renderer.py:  470: printSegment: ₹3.4 – 4.7 Cr
+   DEBUG: 2026-04-06 13:15:16,079:      pdf_renderer.py:  470: printSegment:  | 
+   DEBUG: 2026-04-06 13:15:16,080:      pdf_renderer.py:  470: printSegment: ₹69 – 93L
+   DEBUG: 2026-04-06 13:15:16,080:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,081:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,081:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,081:      pdf_renderer.py:  470: printSegment: Privacy
+   DEBUG: 2026-04-06 13:15:16,082:      pdf_renderer.py:  470: printSegment:  | Complete | Shared (but premium) |
+   DEBUG: 2026-04-06 13:15:16,082:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,082:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,083:      pdf_renderer.py:  470: printSegment: Schedule Flexibility
+   DEBUG: 2026-04-06 13:15:16,083:      pdf_renderer.py:  470: printSegment:  | You decide departure time | Fixed airline schedule |
+   DEBUG: 2026-04-06 13:15:16,084:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,084:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,085:      pdf_renderer.py:  470: printSegment: Airport Experience
+   DEBUG: 2026-04-06 13:15:16,086:      pdf_renderer.py:  470: printSegment:  | Tarmac pickup,
+   DEBUG: 2026-04-06 13:15:16,086:      pdf_renderer.py:  470: printSegment: no queues | First Class lounges |
+   DEBUG: 2026-04-06 13:15:16,087:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,087:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,087:      pdf_renderer.py:  470: printSegment: Luggage
+   DEBUG: 2026-04-06 13:15:16,088:      pdf_renderer.py:  470: printSegment:  | Unlimited | Generous but limited |
+   DEBUG: 2026-04-06 13:15:16,089:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,089:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,090:      pdf_renderer.py:  470: printSegment: The Flex Factor
+   DEBUG: 2026-04-06 13:15:16,090:      pdf_renderer.py:  470: printSegment:  | ∞ (nuclear level) |
+   DEBUG: 2026-04-06 13:15:16,100:      pdf_renderer.py:  470: printSegment: 9/10 (still incredible) |
+   DEBUG: 2026-04-06 13:15:16,101:      pdf_renderer.py:  470: printSegment: 🏨 ACCOMMODATION — 5-Star Ultra-Luxury Resorts
+   DEBUG: 2026-04-06 13:15:16,101:      pdf_renderer.py:  470: printSegment: Province 1: TOKYO + HAKONE (Days 1–5)
+   DEBUG: 2026-04-06 13:15:16,102:      pdf_renderer.py:  470: printSegment: Days 1-3: Aman Tokyo (Otemachi)
+   DEBUG: 2026-04-06 13:15:16,102:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,103:      pdf_renderer.py:  470: printSegment: The Property:
+   DEBUG: 2026-04-06 13:15:16,104:      pdf_renderer.py:  470: printSegment:  Japan
+   DEBUG: 2026-04-06 13:15:16,104:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,107:      pdf_renderer.py:  470: printSegment: s most exclusive urban hotel. Minimalist luxury in a 33-floor tower. Views of
+   DEBUG: 2026-04-06 13:15:16,107:      pdf_renderer.py:  470: printSegment: the Imperial Palace Gardens, Mt. Fuji on clear days.
+   DEBUG: 2026-04-06 13:15:16,108:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,108:      pdf_renderer.py:  470: printSegment: Rooms:
+   DEBUG: 2026-04-06 13:15:16,109:      pdf_renderer.py:  470: printSegment:  3x Premier Rooms + 1x Aman Suite (for you)
+   DEBUG: 2026-04-06 13:15:16,109:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,110:      pdf_renderer.py:  470: printSegment: Rate:
+   DEBUG: 2026-04-06 13:15:16,111:      pdf_renderer.py:  470: printSegment:  ¥150,000 – ¥350,000/night per room (~₹85K – ₹2L/night)
+   DEBUG: 2026-04-06 13:15:16,111:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,112:      pdf_renderer.py:  470: printSegment: 3 Nights, 4 Rooms:
+   DEBUG: 2026-04-06 13:15:16,112:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,113:      pdf_renderer.py:  470: printSegment: ₹15 – 24L
+   DEBUG: 2026-04-06 13:15:16,113:      pdf_renderer.py:  470: printSegment: Days 4-5: Hakone Kowakien Ten-yu (Hakone)
+   DEBUG: 2026-04-06 13:15:16,114:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,114:      pdf_renderer.py:  470: printSegment: The Property:
+   DEBUG: 2026-04-06 13:15:16,116:      pdf_renderer.py:  470: printSegment:  Ultra-modern onsen ryokan perched on a mountainside with Mt. Fuji views from
+   DEBUG: 2026-04-06 13:15:16,117:      pdf_renderer.py:  470: printSegment: your private open-air hot spring bath.
+   DEBUG: 2026-04-06 13:15:16,117:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,118:      pdf_renderer.py:  470: printSegment: Rooms:
+   DEBUG: 2026-04-06 13:15:16,118:      pdf_renderer.py:  470: printSegment:  4x Deluxe Rooms with private onsen
+   DEBUG: 2026-04-06 13:15:16,119:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,119:      pdf_renderer.py:  470: printSegment: Rate:
+   DEBUG: 2026-04-06 13:15:16,120:      pdf_renderer.py:  470: printSegment:  ¥80,000 – ¥150,000/night per room
+   DEBUG: 2026-04-06 13:15:16,120:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,121:      pdf_renderer.py:  470: printSegment: 2 Nights, 4 Rooms:
+   DEBUG: 2026-04-06 13:15:16,121:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,122:      pdf_renderer.py:  470: printSegment: ₹5 – 8L
+   DEBUG: 2026-04-06 13:15:16,122:      pdf_renderer.py:  470: printSegment: Province 1 Total Accommodation: ₹20 – 32L
+   DEBUG: 2026-04-06 13:15:16,123:      pdf_renderer.py:  470: printSegment: Province 2: KYOTO + OSAKA (Days 6–10)
+   DEBUG: 2026-04-06 13:15:16,124:      pdf_renderer.py:  470: printSegment: Days 6-8: The Ritz-Carlton Kyoto (Kamogawa River)
+   DEBUG: 2026-04-06 13:15:16,125:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,125:      pdf_renderer.py:  470: printSegment: The Property:
+   DEBUG: 2026-04-06 13:15:16,128:      pdf_renderer.py:  470: printSegment:  Perched on the banks of the Kamogawa River, walking distance to Gion geisha
+   DEBUG: 2026-04-06 13:15:16,128:      pdf_renderer.py:  470: printSegment: district. Japanese-Western fusion design by award-winning architects.
+   DEBUG: 2026-04-06 13:15:16,129:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,129:      pdf_renderer.py:  470: printSegment: Rooms:
+   DEBUG: 2026-04-06 13:15:16,130:      pdf_renderer.py:  470: printSegment:  3x Deluxe Kamogawa Rooms + 1x Suite
+   DEBUG: 2026-04-06 13:15:16,131:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,131:      pdf_renderer.py:  470: printSegment: Rate:
+   DEBUG: 2026-04-06 13:15:16,132:      pdf_renderer.py:  470: printSegment:  ¥120,000 – ¥300,000/night per room
+   DEBUG: 2026-04-06 13:15:16,132:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,133:      pdf_renderer.py:  470: printSegment: 3 Nights, 4 Rooms:
+   DEBUG: 2026-04-06 13:15:16,133:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,134:      pdf_renderer.py:  470: printSegment: ₹12 – 22L
+   DEBUG: 2026-04-06 13:15:16,134:      pdf_renderer.py:  470: printSegment: Days 9-10: The St. Regis Osaka
+   DEBUG: 2026-04-06 13:15:16,135:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,136:      pdf_renderer.py:  470: printSegment: The Property:
+   DEBUG: 2026-04-06 13:15:16,137:      pdf_renderer.py:  470: printSegment:  Located in the heart of Osaka, overlooking the serene Nakanoshima area. Butler
+   DEBUG: 2026-04-06 13:15:16,138:      pdf_renderer.py:  470: printSegment: service for every room.
+   DEBUG: 2026-04-06 13:15:16,138:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,139:      pdf_renderer.py:  470: printSegment: Rooms:
+   DEBUG: 2026-04-06 13:15:16,139:      pdf_renderer.py:  470: printSegment:  4x Grand Deluxe Rooms
+   DEBUG: 2026-04-06 13:15:16,140:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,140:      pdf_renderer.py:  470: printSegment: Rate:
+   DEBUG: 2026-04-06 13:15:16,141:      pdf_renderer.py:  470: printSegment:  ¥80,000 – ¥120,000/night per room
+   DEBUG: 2026-04-06 13:15:16,142:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,142:      pdf_renderer.py:  470: printSegment: 2 Nights, 4 Rooms:
+   DEBUG: 2026-04-06 13:15:16,143:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,143:      pdf_renderer.py:  470: printSegment: ₹5 – 7L
+   DEBUG: 2026-04-06 13:15:16,144:      pdf_renderer.py:  470: printSegment: Province 2 Total Accommodation: ₹17 – 29L
+   DEBUG: 2026-04-06 13:15:16,145:      pdf_renderer.py:  470: printSegment: Province 3: HOKKAIDO (Days 11–15)
+   DEBUG: 2026-04-06 13:15:16,146:      pdf_renderer.py:  470: printSegment: Days 11-13: Zaborin Ryokan (Niseko/Hanazono)
+   DEBUG: 2026-04-06 13:15:16,146:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,147:      pdf_renderer.py:  470: printSegment: The Property:
+   DEBUG: 2026-04-06 13:15:16,151:      pdf_renderer.py:  470: printSegment:  The most exclusive ryokan in Hokkaido. Only 15 rooms, each with private indoor
+   DEBUG: 2026-04-06 13:15:16,152:      pdf_renderer.py:  470: printSegment: AND outdoor onsen. Surrounded by virgin birch forest. Kaiseki cuisine from a Michelin chef.
+   DEBUG: 2026-04-06 13:15:16,153:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,153:      pdf_renderer.py:  470: printSegment: Rooms:
+   DEBUG: 2026-04-06 13:15:16,153:      pdf_renderer.py:  470: printSegment:  4x Detached Villa Suites
+   DEBUG: 2026-04-06 13:15:16,154:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,154:      pdf_renderer.py:  470: printSegment: Rate:
+   DEBUG: 2026-04-06 13:15:16,155:      pdf_renderer.py:  470: printSegment:  ¥100,000 – ¥200,000/night per room (includes kaiseki dinner + breakfast)
+   DEBUG: 2026-04-06 13:15:16,155:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,156:      pdf_renderer.py:  470: printSegment: 3 Nights, 4 Rooms:
+   DEBUG: 2026-04-06 13:15:16,156:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,157:      pdf_renderer.py:  470: printSegment: ₹8 – 16L
+   DEBUG: 2026-04-06 13:15:16,157:      pdf_renderer.py:  470: printSegment: Days 14-15: Furano Natulux Hotel / Hoshino Resorts TOMAMU
+   DEBUG: 2026-04-06 13:15:16,158:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,158:      pdf_renderer.py:  470: printSegment: The Property:
+   DEBUG: 2026-04-06 13:15:16,159:      pdf_renderer.py:  470: printSegment:  Hoshino Resorts TOMAMU — famous for the 
+   DEBUG: 2026-04-06 13:15:16,159:      pdf_renderer.py:  470: printSegment: "
+   DEBUG: 2026-04-06 13:15:16,159:      pdf_renderer.py:  470: printSegment: Cloud Sea Terrace
+   DEBUG: 2026-04-06 13:15:16,160:      pdf_renderer.py:  470: printSegment: "
+   DEBUG: 2026-04-06 13:15:16,160:      pdf_renderer.py:  470: printSegment:  where you
+   DEBUG: 2026-04-06 13:15:16,161:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,161:      pdf_renderer.py:  470: printSegment: re
+   DEBUG: 2026-04-06 13:15:16,162:      pdf_renderer.py:  470: printSegment: literally above the clouds at sunrise.
+   DEBUG: 2026-04-06 13:15:16,162:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,163:      pdf_renderer.py:  470: printSegment: Rooms:
+   DEBUG: 2026-04-06 13:15:16,163:      pdf_renderer.py:  470: printSegment:  4x Premium Rooms
+   DEBUG: 2026-04-06 13:15:16,164:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,164:      pdf_renderer.py:  470: printSegment: Rate:
+   DEBUG: 2026-04-06 13:15:16,165:      pdf_renderer.py:  470: printSegment:  ¥40,000 – ¥80,000/night
+   DEBUG: 2026-04-06 13:15:16,165:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,165:      pdf_renderer.py:  470: printSegment: 2 Nights, 4 Rooms:
+   DEBUG: 2026-04-06 13:15:16,166:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,166:      pdf_renderer.py:  470: printSegment: ₹3 – 5L
+   DEBUG: 2026-04-06 13:15:16,167:      pdf_renderer.py:  470: printSegment: Province 3 Total Accommodation: ₹11 – 21L
+   DEBUG: 2026-04-06 13:15:16,168:      pdf_renderer.py:  470: printSegment: Province 4: OKINAWA (Days 16–20)
+   DEBUG: 2026-04-06 13:15:16,168:      pdf_renderer.py:  470: printSegment: Days 16-18: Hoshinoya Taketomi Island
+   DEBUG: 2026-04-06 13:15:16,169:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,169:      pdf_renderer.py:  470: printSegment: The Property:
+   DEBUG: 2026-04-06 13:15:16,174:      pdf_renderer.py:  470: printSegment:  An entire traditional Okinawan village converted into an ultra-luxury resort on a
+   DEBUG: 2026-04-06 13:15:16,175:      pdf_renderer.py:  470: printSegment: remote island. No cars — only water buffalo carts and bicycles. Pristine coral reef beaches. Stunning.
+   DEBUG: 2026-04-06 13:15:16,175:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,176:      pdf_renderer.py:  470: printSegment: Rooms:
+   DEBUG: 2026-04-06 13:15:16,176:      pdf_renderer.py:  470: printSegment:  4x Private Villas
+   DEBUG: 2026-04-06 13:15:16,177:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,177:      pdf_renderer.py:  470: printSegment: Rate:
+   DEBUG: 2026-04-06 13:15:16,178:      pdf_renderer.py:  470: printSegment:  ¥80,000 – ¥150,000/night per villa
+   DEBUG: 2026-04-06 13:15:16,178:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,179:      pdf_renderer.py:  470: printSegment: 3 Nights, 4 Villas:
+   DEBUG: 2026-04-06 13:15:16,179:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,180:      pdf_renderer.py:  470: printSegment: ₹7 – 12L
+   DEBUG: 2026-04-06 13:15:16,180:      pdf_renderer.py:  470: printSegment: Days 19-20: The Ritz-Carlton Okinawa (Nago)
+   DEBUG: 2026-04-06 13:15:16,181:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,181:      pdf_renderer.py:  470: printSegment: The Property:
+   DEBUG: 2026-04-06 13:15:16,183:      pdf_renderer.py:  470: printSegment:  Hilltop resort overlooking the East China Sea. Golf course, infinity pool, private
+   DEBUG: 2026-04-06 13:15:16,184:      pdf_renderer.py:  470: printSegment: beach access. The grand finale.
+   DEBUG: 2026-04-06 13:15:16,184:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,185:      pdf_renderer.py:  470: printSegment: Rooms:
+   DEBUG: 2026-04-06 13:15:16,185:      pdf_renderer.py:  470: printSegment:  3x Deluxe Rooms + 1x Ritz Suite
+   DEBUG: 2026-04-06 13:15:16,186:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,186:      pdf_renderer.py:  470: printSegment: Rate:
+   DEBUG: 2026-04-06 13:15:16,187:      pdf_renderer.py:  470: printSegment:  ¥60,000 – ¥200,000/night
+   DEBUG: 2026-04-06 13:15:16,187:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,188:      pdf_renderer.py:  470: printSegment: 2 Nights, 4 Rooms:
+   DEBUG: 2026-04-06 13:15:16,188:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,189:      pdf_renderer.py:  470: printSegment: ₹4 – 8L
+   DEBUG: 2026-04-06 13:15:16,189:      pdf_renderer.py:  470: printSegment: Province 4 Total Accommodation: ₹11 – 20L
+   DEBUG: 2026-04-06 13:15:16,190:      pdf_renderer.py:  470: printSegment: Total Accommodation (20 Nights)
+   DEBUG: 2026-04-06 13:15:16,191:      pdf_renderer.py:  470: printSegment: | Province | Hotels | Cost |
+   DEBUG: 2026-04-06 13:15:16,192:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,192:      pdf_renderer.py:  470: printSegment: |---|---|---|
+   DEBUG: 2026-04-06 13:15:16,193:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,193:      pdf_renderer.py:  470: printSegment: | Tokyo + Hakone | Aman Tokyo, Kowakien Ten-yu | ₹20 – 32L |
+   DEBUG: 2026-04-06 13:15:16,194:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,195:      pdf_renderer.py:  470: printSegment: | Kyoto + Osaka |
+   DEBUG: 2026-04-06 13:15:16,196:      pdf_renderer.py:  470: printSegment: Ritz-Carlton Kyoto, St. Regis Osaka | ₹17 – 29L |
+   DEBUG: 2026-04-06 13:15:16,197:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,197:      pdf_renderer.py:  470: printSegment: | Hokkaido | Zaborin, Hoshino TOMAMU | ₹11 – 21L |
+   DEBUG: 2026-04-06 13:15:16,198:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,199:      pdf_renderer.py:  470: printSegment: | Okinawa |
+   DEBUG: 2026-04-06 13:15:16,200:      pdf_renderer.py:  470: printSegment: Hoshinoya Taketomi, Ritz-Carlton Okinawa | ₹11 – 20L |
+   DEBUG: 2026-04-06 13:15:16,200:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,201:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,201:      pdf_renderer.py:  470: printSegment: TOTAL
+   DEBUG: 2026-04-06 13:15:16,202:      pdf_renderer.py:  470: printSegment:  | | 
+   DEBUG: 2026-04-06 13:15:16,202:      pdf_renderer.py:  470: printSegment: ₹59 – 102L
+   DEBUG: 2026-04-06 13:15:16,203:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,204:      pdf_renderer.py:  470: printSegment: 🏎️ SUPERCAR 
+   DEBUG: 2026-04-06 13:15:16,204:      pdf_renderer.py:  470: printSegment: &
+   DEBUG: 2026-04-06 13:15:16,205:      pdf_renderer.py:  470: printSegment:  LUXURY VEHICLE RENTALS
+   DEBUG: 2026-04-06 13:15:16,205:      pdf_renderer.py:  470: printSegment: The Fleet Strategy
+   DEBUG: 2026-04-06 13:15:16,206:      pdf_renderer.py:  470: printSegment: For 7 people, you need a 
+   DEBUG: 2026-04-06 13:15:16,207:      pdf_renderer.py:  470: printSegment: convoy approach
+   DEBUG: 2026-04-06 13:15:16,208:      pdf_renderer.py:  470: printSegment: : 1-2 supercars for the experience + 1 luxury van/SUV for the group +
+   DEBUG: 2026-04-06 13:15:16,208:      pdf_renderer.py:  470: printSegment: luggage.
+   DEBUG: 2026-04-06 13:15:16,209:      pdf_renderer.py:  470: printSegment: Province 1: Tokyo + Hakone (5 Days)
+   DEBUG: 2026-04-06 13:15:16,210:      pdf_renderer.py:  470: printSegment: | Vehicle | Purpose | Daily Rate (¥) | Daily Rate (₹) | Days | Total (₹) |
+   DEBUG: 2026-04-06 13:15:16,210:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,211:      pdf_renderer.py:  470: printSegment: |---|---|---|---|---|---|
+   DEBUG: 2026-04-06 13:15:16,211:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,211:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,212:      pdf_renderer.py:  470: printSegment: Ferrari 488 Spider
+   DEBUG: 2026-04-06 13:15:16,214:      pdf_renderer.py:  470: printSegment:  | Supercar
+   DEBUG: 2026-04-06 13:15:16,215:      pdf_renderer.py:  470: printSegment: experience — Tokyo cruise + Hakone mountain roads | ¥180,000 | ~₹1,00,000 | 3 | ₹3,00,000 |
+   DEBUG: 2026-04-06 13:15:16,215:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,216:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,216:      pdf_renderer.py:  470: printSegment: Lamborghini Huracán EVO
+   DEBUG: 2026-04-06 13:15:16,218:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,218:      pdf_renderer.py:  470: printSegment: Swap midway for variety | ¥200,000 | ~₹1,10,000 | 2 | ₹2,20,000 |
+   DEBUG: 2026-04-06 13:15:16,219:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,219:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,219:      pdf_renderer.py:  470: printSegment: Lexus LM 350h
+   DEBUG: 2026-04-06 13:15:16,222:      pdf_renderer.py:  470: printSegment:  (luxury van) | Group transport — 7 seats,
+   DEBUG: 2026-04-06 13:15:16,223:      pdf_renderer.py:  470: printSegment: first-class cabin, partition screen | ¥80,000 | ~₹45,000 | 5 | ₹2,25,000 |
+   DEBUG: 2026-04-06 13:15:16,223:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,223:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,224:      pdf_renderer.py:  470: printSegment: Toyota Alphard Executive Lounge
+   DEBUG: 2026-04-06 13:15:16,225:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,226:      pdf_renderer.py:  470: printSegment: Backup/luggage vehicle | ¥40,000 | ~₹22,000 | 5 | ₹1,10,000 |
+   DEBUG: 2026-04-06 13:15:16,226:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,227:      pdf_renderer.py:  470: printSegment: | | | | | 
+   DEBUG: 2026-04-06 13:15:16,227:      pdf_renderer.py:  470: printSegment: Subtotal
+   DEBUG: 2026-04-06 13:15:16,228:      pdf_renderer.py:  470: printSegment:  | 
+   DEBUG: 2026-04-06 13:15:16,228:      pdf_renderer.py:  470: printSegment: ₹8,55,000
+   DEBUG: 2026-04-06 13:15:16,229:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,229:      pdf_renderer.py:  470: printSegment: [
+   DEBUG: 2026-04-06 13:15:16,229:      pdf_renderer.py:  470: printSegment: !
+   DEBUG: 2026-04-06 13:15:16,230:      pdf_renderer.py:  470: printSegment: NOTE
+   DEBUG: 2026-04-06 13:15:16,230:      pdf_renderer.py:  470: printSegment: ]
+   DEBUG: 2026-04-06 13:15:16,231:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,231:      pdf_renderer.py:  470: printSegment: Bugatti rentals are extremely rare in Japan. The closest option is through 
+   DEBUG: 2026-04-06 13:15:16,232:      pdf_renderer.py:  470: printSegment: The Outliners
+   DEBUG: 2026-04-06 13:15:16,232:      pdf_renderer.py:  470: printSegment: Tokyo
+   DEBUG: 2026-04-06 13:15:16,233:      pdf_renderer.py:  470: printSegment:  or 
+   DEBUG: 2026-04-06 13:15:16,233:      pdf_renderer.py:  470: printSegment: Omoshiro Rent-a-Car
+   DEBUG: 2026-04-06 13:15:16,240:      pdf_renderer.py:  470: printSegment: , but availability is limited to Ferrari, Lamborghini, McLaren,
+   DEBUG: 2026-04-06 13:15:16,242:      pdf_renderer.py:  470: printSegment: Porsche, and select GT cars. For a Bugatti experience, a private track day can be arranged at Fuji
+   DEBUG: 2026-04-06 13:15:16,242:      pdf_renderer.py:  470: printSegment: Speedway (~₹15-25L for the day).
+   DEBUG: 2026-04-06 13:15:16,243:      pdf_renderer.py:  470: printSegment: Province 2: Kyoto + Osaka (5 Days)
+   DEBUG: 2026-04-06 13:15:16,243:      pdf_renderer.py:  470: printSegment: | Vehicle | Purpose | Daily Rate (₹) | Days | Total (₹) |
+   DEBUG: 2026-04-06 13:15:16,244:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,244:      pdf_renderer.py:  470: printSegment: |---|---|---|---|---|
+   DEBUG: 2026-04-06 13:15:16,245:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,245:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,246:      pdf_renderer.py:  470: printSegment: Porsche 911 Turbo S
+   DEBUG: 2026-04-06 13:15:16,246:      pdf_renderer.py:  470: printSegment:  | Grand touring through
+   DEBUG: 2026-04-06 13:15:16,247:      pdf_renderer.py:  470: printSegment: Kyoto
+   DEBUG: 2026-04-06 13:15:16,247:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,248:      pdf_renderer.py:  470: printSegment: s scenic mountain roads | ~₹90,000 | 3 | ₹2,70,000 |
+   DEBUG: 2026-04-06 13:15:16,248:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,249:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,249:      pdf_renderer.py:  470: printSegment: Mercedes-AMG GT Roadster
+   DEBUG: 2026-04-06 13:15:16,250:      pdf_renderer.py:  470: printSegment:  | Osaka city cruising | ~₹85,000 |
+   DEBUG: 2026-04-06 13:15:16,251:      pdf_renderer.py:  470: printSegment: 2 | ₹1,70,000 |
+   DEBUG: 2026-04-06 13:15:16,251:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,251:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,252:      pdf_renderer.py:  470: printSegment: Lexus LM 350h
+   DEBUG: 2026-04-06 13:15:16,252:      pdf_renderer.py:  470: printSegment:  | Group transport | ~₹45,000 | 5 | ₹2,25,000 |
+   DEBUG: 2026-04-06 13:15:16,253:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,253:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,254:      pdf_renderer.py:  470: printSegment: Mercedes V-Class / Alphard
+   DEBUG: 2026-04-06 13:15:16,255:      pdf_renderer.py:  470: printSegment:  | Support
+   DEBUG: 2026-04-06 13:15:16,255:      pdf_renderer.py:  470: printSegment: vehicle | ~₹22,000 | 5 | ₹1,10,000 |
+   DEBUG: 2026-04-06 13:15:16,256:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,257:      pdf_renderer.py:  470: printSegment: | | | | 
+   DEBUG: 2026-04-06 13:15:16,257:      pdf_renderer.py:  470: printSegment: Subtotal
+   DEBUG: 2026-04-06 13:15:16,258:      pdf_renderer.py:  470: printSegment:  | 
+   DEBUG: 2026-04-06 13:15:16,258:      pdf_renderer.py:  470: printSegment: ₹7,75,000
+   DEBUG: 2026-04-06 13:15:16,258:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,259:      pdf_renderer.py:  470: printSegment: Province 3: Hokkaido (5 Days)
+   DEBUG: 2026-04-06 13:15:16,260:      pdf_renderer.py:  470: printSegment: | Vehicle | Purpose | Daily Rate (₹) | Days | Total (₹) |
+   DEBUG: 2026-04-06 13:15:16,260:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,261:      pdf_renderer.py:  470: printSegment: |---|---|---|---|---|
+   DEBUG: 2026-04-06 13:15:16,261:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,262:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,262:      pdf_renderer.py:  470: printSegment: Nissan GT-R NISMO
+   DEBUG: 2026-04-06 13:15:16,263:      pdf_renderer.py:  470: printSegment:  | Hokkaido
+   DEBUG: 2026-04-06 13:15:16,263:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,264:      pdf_renderer.py:  470: printSegment: s epic
+   DEBUG: 2026-04-06 13:15:16,265:      pdf_renderer.py:  470: printSegment: mountain roads deserve Godzilla | ~₹70,000 | 3 | ₹2,10,000 |
+   DEBUG: 2026-04-06 13:15:16,266:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,266:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,267:      pdf_renderer.py:  470: printSegment: Mercedes-Maybach GLS 600
+   DEBUG: 2026-04-06 13:15:16,269:      pdf_renderer.py:  470: printSegment:  | Luxury SUV for Hokkaido
+   DEBUG: 2026-04-06 13:15:16,269:      pdf_renderer.py:  470: printSegment: terrain + group comfort | ~₹80,000 | 5 | ₹4,00,000 |
+   DEBUG: 2026-04-06 13:15:16,270:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,270:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,271:      pdf_renderer.py:  470: printSegment: Toyota Alphard Executive
+   DEBUG: 2026-04-06 13:15:16,272:      pdf_renderer.py:  470: printSegment:  | Support + scenic group drives | ~₹22,000 |
+   DEBUG: 2026-04-06 13:15:16,273:      pdf_renderer.py:  470: printSegment: 5 | ₹1,10,000 |
+   DEBUG: 2026-04-06 13:15:16,273:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,274:      pdf_renderer.py:  470: printSegment: | | | | 
+   DEBUG: 2026-04-06 13:15:16,274:      pdf_renderer.py:  470: printSegment: Subtotal
+   DEBUG: 2026-04-06 13:15:16,275:      pdf_renderer.py:  470: printSegment:  | 
+   DEBUG: 2026-04-06 13:15:16,275:      pdf_renderer.py:  470: printSegment: ₹7,20,000
+   DEBUG: 2026-04-06 13:15:16,276:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,277:      pdf_renderer.py:  470: printSegment: Province 4: Okinawa (5 Days)
+   DEBUG: 2026-04-06 13:15:16,277:      pdf_renderer.py:  470: printSegment: | Vehicle | Purpose | Daily Rate (₹) | Days | Total (₹) |
+   DEBUG: 2026-04-06 13:15:16,278:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,278:      pdf_renderer.py:  470: printSegment: |---|---|---|---|---|
+   DEBUG: 2026-04-06 13:15:16,279:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,279:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,280:      pdf_renderer.py:  470: printSegment: McLaren 720S Spider
+   DEBUG: 2026-04-06 13:15:16,280:      pdf_renderer.py:  470: printSegment:  | Okinawa
+   DEBUG: 2026-04-06 13:15:16,281:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,283:      pdf_renderer.py:  470: printSegment: s coastal roads
+   DEBUG: 2026-04-06 13:15:16,283:      pdf_renderer.py:  470: printSegment: with the roof down | ~₹1,00,000 | 3 | ₹3,00,000 |
+   DEBUG: 2026-04-06 13:15:16,284:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,284:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,285:      pdf_renderer.py:  470: printSegment: Rolls Royce Cullinan
+   DEBUG: 2026-04-06 13:15:16,286:      pdf_renderer.py:  470: printSegment:  | The ultimate luxury SUV for the finale |
+   DEBUG: 2026-04-06 13:15:16,287:      pdf_renderer.py:  470: printSegment: ~₹1,20,000 | 3 | ₹3,60,000 |
+   DEBUG: 2026-04-06 13:15:16,287:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,288:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,288:      pdf_renderer.py:  470: printSegment: Lexus LX 600
+   DEBUG: 2026-04-06 13:15:16,289:      pdf_renderer.py:  470: printSegment:  | Practical luxury for group + island exploration | ~₹40,000 | 5 | ₹2,00,000 |
+   DEBUG: 2026-04-06 13:15:16,290:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,290:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,291:      pdf_renderer.py:  470: printSegment: Alphard / HiAce Grand Cabin
+   DEBUG: 2026-04-06 13:15:16,292:      pdf_renderer.py:  470: printSegment:  | Group + luggage | ~₹20,000 | 5 | ₹1,00,000 |
+   DEBUG: 2026-04-06 13:15:16,293:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,293:      pdf_renderer.py:  470: printSegment: | | | | 
+   DEBUG: 2026-04-06 13:15:16,294:      pdf_renderer.py:  470: printSegment: Subtotal
+   DEBUG: 2026-04-06 13:15:16,294:      pdf_renderer.py:  470: printSegment:  | 
+   DEBUG: 2026-04-06 13:15:16,295:      pdf_renderer.py:  470: printSegment: ₹9,60,000
+   DEBUG: 2026-04-06 13:15:16,296:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,296:      pdf_renderer.py:  470: printSegment: Total Vehicle Rentals
+   DEBUG: 2026-04-06 13:15:16,297:      pdf_renderer.py:  470: printSegment: | Province | Fleet | Cost |
+   DEBUG: 2026-04-06 13:15:16,298:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,298:      pdf_renderer.py:  470: printSegment: |---|---|---|
+   DEBUG: 2026-04-06 13:15:16,299:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,300:      pdf_renderer.py:  470: printSegment: | Tokyo + Hakone | Ferrari 488 + Lambo Huracán + Lexus LM + Alphard | ₹8.55L |
+   DEBUG: 2026-04-06 13:15:16,300:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,302:      pdf_renderer.py:  470: printSegment: |
+   DEBUG: 2026-04-06 13:15:16,303:      pdf_renderer.py:  470: printSegment: Kyoto + Osaka | 911 Turbo S + AMG GT + Lexus LM + V-Class | ₹7.75L |
+   DEBUG: 2026-04-06 13:15:16,304:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,305:      pdf_renderer.py:  470: printSegment: | Hokkaido | GT-R NISMO + Maybach
+   DEBUG: 2026-04-06 13:15:16,305:      pdf_renderer.py:  470: printSegment: GLS + Alphard | ₹7.20L |
+   DEBUG: 2026-04-06 13:15:16,306:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,307:      pdf_renderer.py:  470: printSegment: | Okinawa | McLaren 720S + Cullinan + LX 600 + Alphard | ₹9.60L |
+   DEBUG: 2026-04-06 13:15:16,307:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,308:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,309:      pdf_renderer.py:  470: printSegment: TOTAL
+   DEBUG: 2026-04-06 13:15:16,309:      pdf_renderer.py:  470: printSegment:  | | 
+   DEBUG: 2026-04-06 13:15:16,310:      pdf_renderer.py:  470: printSegment: ₹33.1L
+   DEBUG: 2026-04-06 13:15:16,310:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,311:      pdf_renderer.py:  470: printSegment: [
+   DEBUG: 2026-04-06 13:15:16,311:      pdf_renderer.py:  470: printSegment: !
+   DEBUG: 2026-04-06 13:15:16,312:      pdf_renderer.py:  470: printSegment: TIP
+   DEBUG: 2026-04-06 13:15:16,313:      pdf_renderer.py:  470: printSegment: ]
+   DEBUG: 2026-04-06 13:15:16,313:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,320:      pdf_renderer.py:  470: printSegment: All supercar rentals in Japan include basic insurance. Additional CDW (Collision Damage
+   DEBUG: 2026-04-06 13:15:16,322:      pdf_renderer.py:  470: printSegment: Waiver) recommended at ~¥5,000-10,000/day extra. International Driving Permit (IDP) is mandatory
+   DEBUG: 2026-04-06 13:15:16,323:      pdf_renderer.py:  470: printSegment: — get it from India before departure.
+   DEBUG: 2026-04-06 13:15:16,324:      pdf_renderer.py:  470: printSegment: 📅 DAY-BY-DAY ITINERARY
+   DEBUG: 2026-04-06 13:15:16,325:      pdf_renderer.py:  470: printSegment: 🏙️ PROVINCE 1: TOKYO + HAKONE (Days 1–5)
+   DEBUG: 2026-04-06 13:15:16,326:      pdf_renderer.py:  470: printSegment: Day 1 — Arrival in Tokyo
+   DEBUG: 2026-04-06 13:15:16,326:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,327:      pdf_renderer.py:  470: printSegment: Morning:
+   DEBUG: 2026-04-06 13:15:16,328:      pdf_renderer.py:  470: printSegment:  Arrive Tokyo Haneda (private jet: tarmac → customs → car in 15 mins / first class: fast-track
+   DEBUG: 2026-04-06 13:15:16,329:      pdf_renderer.py:  470: printSegment: immigration)
+   DEBUG: 2026-04-06 13:15:16,330:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,330:      pdf_renderer.py:  470: printSegment: Transport:
+   DEBUG: 2026-04-06 13:15:16,331:      pdf_renderer.py:  470: printSegment:  Lexus LM picks up the group. Ferrari 488 waiting for you at the FBO/airport.
+   DEBUG: 2026-04-06 13:15:16,332:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,333:      pdf_renderer.py:  470: printSegment: Check-in:
+   DEBUG: 2026-04-06 13:15:16,333:      pdf_renderer.py:  470: printSegment:  Aman Tokyo. Settle in. Private welcome by the Aman team.
+   DEBUG: 2026-04-06 13:15:16,334:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,334:      pdf_renderer.py:  470: printSegment: Afternoon:
+   DEBUG: 2026-04-06 13:15:16,335:      pdf_renderer.py:  470: printSegment:  Recovery time. Aman Spa — Japanese onsen-style treatments for the group.
+   DEBUG: 2026-04-06 13:15:16,335:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,336:      pdf_renderer.py:  470: printSegment: Evening:
+   DEBUG: 2026-04-06 13:15:16,336:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,336:      pdf_renderer.py:  470: printSegment: Sukiyabashi Jiro
+   DEBUG: 2026-04-06 13:15:16,337:      pdf_renderer.py:  470: printSegment:  (if available) or 
+   DEBUG: 2026-04-06 13:15:16,337:      pdf_renderer.py:  470: printSegment: Ginza Kojyu
+   DEBUG: 2026-04-06 13:15:16,338:      pdf_renderer.py:  470: printSegment:  — private omakase dinner for 7. Budget:
+   DEBUG: 2026-04-06 13:15:16,339:      pdf_renderer.py:  470: printSegment: ¥300,000-500,000 (~₹1.7-2.8L) for the table.
+   DEBUG: 2026-04-06 13:15:16,339:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,340:      pdf_renderer.py:  470: printSegment: Night:
+   DEBUG: 2026-04-06 13:15:16,341:      pdf_renderer.py:  470: printSegment:  Roppongi nightlife. Ferrari 488 cruise through Shibuya crossing (yes, you can drive through
+   DEBUG: 2026-04-06 13:15:16,341:      pdf_renderer.py:  470: printSegment: it).
+   DEBUG: 2026-04-06 13:15:16,341:      pdf_renderer.py:  470: printSegment: Day 2 — Tokyo Supercar Day
+   DEBUG: 2026-04-06 13:15:16,342:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,343:      pdf_renderer.py:  470: printSegment: Morning:
+   DEBUG: 2026-04-06 13:15:16,343:      pdf_renderer.py:  470: printSegment:  Tsukiji Outer Market for breakfast. Fresh sushi at 7 AM.
+   DEBUG: 2026-04-06 13:15:16,344:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,344:      pdf_renderer.py:  470: printSegment: Mid-morning:
+   DEBUG: 2026-04-06 13:15:16,344:      pdf_renderer.py:  470: printSegment:  Swap to 
+   DEBUG: 2026-04-06 13:15:16,345:      pdf_renderer.py:  470: printSegment: Lamborghini Huracán
+   DEBUG: 2026-04-06 13:15:16,345:      pdf_renderer.py:  470: printSegment: . Drive through Daikoku PA (Japan
+   DEBUG: 2026-04-06 13:15:16,346:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,348:      pdf_renderer.py:  470: printSegment: s most famous
+   DEBUG: 2026-04-06 13:15:16,349:      pdf_renderer.py:  470: printSegment: car meetup spot — supercars gather here every night, go in the morning for photos).
+   DEBUG: 2026-04-06 13:15:16,349:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,350:      pdf_renderer.py:  470: printSegment: Afternoon:
+   DEBUG: 2026-04-06 13:15:16,350:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,350:      pdf_renderer.py:  470: printSegment: Ginza shopping
+   DEBUG: 2026-04-06 13:15:16,353:      pdf_renderer.py:  470: printSegment:  — Chanel, Louis Vuitton, Hermès flagship stores (Japan prices are 15-20%
+   DEBUG: 2026-04-06 13:15:16,354:      pdf_renderer.py:  470: printSegment: cheaper than India for luxury goods due to tax-free shopping).
+   DEBUG: 2026-04-06 13:15:16,354:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,355:      pdf_renderer.py:  470: printSegment: Evening:
+   DEBUG: 2026-04-06 13:15:16,355:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,356:      pdf_renderer.py:  470: printSegment: TeamLab Borderless
+   DEBUG: 2026-04-06 13:15:16,356:      pdf_renderer.py:  470: printSegment:  — immersive digital art museum. Mind-bending.
+   DEBUG: 2026-04-06 13:15:16,357:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,357:      pdf_renderer.py:  470: printSegment: Dinner:
+   DEBUG: 2026-04-06 13:15:16,358:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,358:      pdf_renderer.py:  470: printSegment: Narisawa
+   DEBUG: 2026-04-06 13:15:16,359:      pdf_renderer.py:  470: printSegment:  (ranked #1 in Asia multiple times) — innovative Japanese cuisine. Budget:
+   DEBUG: 2026-04-06 13:15:16,360:      pdf_renderer.py:  470: printSegment: ¥100,000-150,000 for 7.
+   DEBUG: 2026-04-06 13:15:16,360:      pdf_renderer.py:  470: printSegment: Day 3 — Tokyo Culture + Night
+   DEBUG: 2026-04-06 13:15:16,361:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,361:      pdf_renderer.py:  470: printSegment: Morning:
+   DEBUG: 2026-04-06 13:15:16,362:      pdf_renderer.py:  470: printSegment:  Meiji Shrine + Harajuku street walk — contrast of ancient and ultra-modern.
+   DEBUG: 2026-04-06 13:15:16,362:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,363:      pdf_renderer.py:  470: printSegment: Afternoon:
+   DEBUG: 2026-04-06 13:15:16,363:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,364:      pdf_renderer.py:  470: printSegment: Akihabara
+   DEBUG: 2026-04-06 13:15:16,364:      pdf_renderer.py:  470: printSegment:  — anime/tech paradise. 
+   DEBUG: 2026-04-06 13:15:16,365:      pdf_renderer.py:  470: printSegment: Shibuya Sky
+   DEBUG: 2026-04-06 13:15:16,366:      pdf_renderer.py:  470: printSegment:  observation deck — Tokyo from 230m.
+   DEBUG: 2026-04-06 13:15:16,366:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,366:      pdf_renderer.py:  470: printSegment: Evening:
+   DEBUG: 2026-04-06 13:15:16,367:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,367:      pdf_renderer.py:  470: printSegment: Private sumo viewing
+   DEBUG: 2026-04-06 13:15:16,370:      pdf_renderer.py:  470: printSegment:  — arrange through the hotel concierge. A sumo stable visit with a
+   DEBUG: 2026-04-06 13:15:16,371:      pdf_renderer.py:  470: printSegment: chanko-nabe (sumo stew) dinner. Budget: ¥200,000-400,000 for private group.
+   DEBUG: 2026-04-06 13:15:16,371:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,372:      pdf_renderer.py:  470: printSegment: Night:
+   DEBUG: 2026-04-06 13:15:16,372:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,373:      pdf_renderer.py:  470: printSegment: Golden Gai
+   DEBUG: 2026-04-06 13:15:16,374:      pdf_renderer.py:  470: printSegment:  (Shinjuku) — 200+ tiny bars in narrow alleys. Iconic. Then convoy cruise through
+   DEBUG: 2026-04-06 13:15:16,375:      pdf_renderer.py:  470: printSegment: Shinjuku neon streets.
+   DEBUG: 2026-04-06 13:15:16,375:      pdf_renderer.py:  470: printSegment: Day 4 — Tokyo → Hakone (Supercar Mountain Run)
+   DEBUG: 2026-04-06 13:15:16,376:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,376:      pdf_renderer.py:  470: printSegment: Morning:
+   DEBUG: 2026-04-06 13:15:16,377:      pdf_renderer.py:  470: printSegment:  Check out of Aman Tokyo.
+   DEBUG: 2026-04-06 13:15:16,377:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,378:      pdf_renderer.py:  470: printSegment: THE DRIVE:
+   DEBUG: 2026-04-06 13:15:16,379:      pdf_renderer.py:  470: printSegment:  Tokyo → Hakone via the 
+   DEBUG: 2026-04-06 13:15:16,379:      pdf_renderer.py:  470: printSegment: Turnpike 
+   DEBUG: 2026-04-06 13:15:16,380:      pdf_renderer.py:  470: printSegment: &
+   DEBUG: 2026-04-06 13:15:16,380:      pdf_renderer.py:  470: printSegment:  Hakone Skyline toll roads
+   DEBUG: 2026-04-06 13:15:16,381:      pdf_renderer.py:  470: printSegment:  — Japan
+   DEBUG: 2026-04-06 13:15:16,381:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,387:      pdf_renderer.py:  470: printSegment: s most
+   DEBUG: 2026-04-06 13:15:16,392:      pdf_renderer.py:  470: printSegment: legendary driving roads. Sweeping curves through mountains with Mt. Fuji appearing and
+   DEBUG: 2026-04-06 13:15:16,393:      pdf_renderer.py:  470: printSegment: disappearing through clouds. Ferrari 488 Spider, roof down. The group follows in the Lexus LM.
+   DEBUG: 2026-04-06 13:15:16,394:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,394:      pdf_renderer.py:  470: printSegment: Distance:
+   DEBUG: 2026-04-06 13:15:16,395:      pdf_renderer.py:  470: printSegment:  ~100 km, but you
+   DEBUG: 2026-04-06 13:15:16,395:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,396:      pdf_renderer.py:  470: printSegment: ll want to take 3-4 hours, stopping at viewpoints.
+   DEBUG: 2026-04-06 13:15:16,396:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,397:      pdf_renderer.py:  470: printSegment: Check-in:
+   DEBUG: 2026-04-06 13:15:16,398:      pdf_renderer.py:  470: printSegment:  Hakone Kowakien Ten-yu. Private onsen in your room with Mt. Fuji view.
+   DEBUG: 2026-04-06 13:15:16,398:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,399:      pdf_renderer.py:  470: printSegment: Afternoon:
+   DEBUG: 2026-04-06 13:15:16,399:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,400:      pdf_renderer.py:  470: printSegment: Hakone Open-Air Museum
+   DEBUG: 2026-04-06 13:15:16,401:      pdf_renderer.py:  470: printSegment:  — sculptures set against mountains.
+   DEBUG: 2026-04-06 13:15:16,401:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,402:      pdf_renderer.py:  470: printSegment: Evening:
+   DEBUG: 2026-04-06 13:15:16,402:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,403:      pdf_renderer.py:  470: printSegment: Private kaiseki dinner
+   DEBUG: 2026-04-06 13:15:16,404:      pdf_renderer.py:  470: printSegment:  at the ryokan — multi-course Japanese haute cuisine. Included in
+   DEBUG: 2026-04-06 13:15:16,404:      pdf_renderer.py:  470: printSegment: room rate.
+   DEBUG: 2026-04-06 13:15:16,405:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,406:      pdf_renderer.py:  470: printSegment: Night:
+   DEBUG: 2026-04-06 13:15:16,406:      pdf_renderer.py:  470: printSegment:  Soak in your private outdoor onsen under the stars. Mt. Fuji lit by moonlight.
+   DEBUG: 2026-04-06 13:15:16,407:      pdf_renderer.py:  470: printSegment: Day 5 — Hakone Exploration → Fly to Kyoto
+   DEBUG: 2026-04-06 13:15:16,408:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,408:      pdf_renderer.py:  470: printSegment: Morning:
+   DEBUG: 2026-04-06 13:15:16,409:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,409:      pdf_renderer.py:  470: printSegment: Lake Ashi cruise
+   DEBUG: 2026-04-06 13:15:16,411:      pdf_renderer.py:  470: printSegment:  — pirate ship replica across the volcanic lake with Fuji as backdrop.
+   DEBUG: 2026-04-06 13:15:16,411:      pdf_renderer.py:  470: printSegment: Ridiculous and beautiful.
+   DEBUG: 2026-04-06 13:15:16,412:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,412:      pdf_renderer.py:  470: printSegment: Late Morning:
+   DEBUG: 2026-04-06 13:15:16,413:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,414:      pdf_renderer.py:  470: printSegment: Owakudani
+   DEBUG: 2026-04-06 13:15:16,416:      pdf_renderer.py:  470: printSegment:  — volcanic valley with active sulfur vents. Eat the famous black eggs
+   DEBUG: 2026-04-06 13:15:16,417:      pdf_renderer.py:  470: printSegment: (legend: each one adds 7 years to your life).
+   DEBUG: 2026-04-06 13:15:16,417:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,418:      pdf_renderer.py:  470: printSegment: Afternoon:
+   DEBUG: 2026-04-06 13:15:16,419:      pdf_renderer.py:  470: printSegment:  Drive back to Tokyo. Drop cars. Fly/Shinkansen to Kyoto.
+   DEBUG: 2026-04-06 13:15:16,419:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,420:      pdf_renderer.py:  470: printSegment: Private jet:
+   DEBUG: 2026-04-06 13:15:16,421:      pdf_renderer.py:  470: printSegment:  40-min hop Haneda → Itami/Kansai
+   DEBUG: 2026-04-06 13:15:16,421:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,422:      pdf_renderer.py:  470: printSegment: First class option:
+   DEBUG: 2026-04-06 13:15:16,422:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,423:      pdf_renderer.py:  470: printSegment: Shinkansen (bullet train) Green Car
+   DEBUG: 2026-04-06 13:15:16,425:      pdf_renderer.py:  470: printSegment:  — 2 hrs 15 min, an
+   DEBUG: 2026-04-06 13:15:16,426:      pdf_renderer.py:  470: printSegment: experience in itself. Mt. Fuji view from the train window.
+   DEBUG: 2026-04-06 13:15:16,426:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,427:      pdf_renderer.py:  470: printSegment: Evening:
+   DEBUG: 2026-04-06 13:15:16,427:      pdf_renderer.py:  470: printSegment:  Arrive Kyoto. Check into 
+   DEBUG: 2026-04-06 13:15:16,428:      pdf_renderer.py:  470: printSegment: The Ritz-Carlton Kyoto
+   DEBUG: 2026-04-06 13:15:16,429:      pdf_renderer.py:  470: printSegment: . Walk along Kamogawa River at
+   DEBUG: 2026-04-06 13:15:16,430:      pdf_renderer.py:  470: printSegment: dusk. Dinner at hotel
+   DEBUG: 2026-04-06 13:15:16,430:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,431:      pdf_renderer.py:  470: printSegment: s Michelin-starred 
+   DEBUG: 2026-04-06 13:15:16,432:      pdf_renderer.py:  470: printSegment: Mizuki
+   DEBUG: 2026-04-06 13:15:16,432:      pdf_renderer.py:  470: printSegment:  restaurant.
+   DEBUG: 2026-04-06 13:15:16,433:      pdf_renderer.py:  470: printSegment: ⛩️ PROVINCE 2: KYOTO + OSAKA (Days 6–10)
+   DEBUG: 2026-04-06 13:15:16,434:      pdf_renderer.py:  470: printSegment: Day 6 — Kyoto Temples + Geisha District
+   DEBUG: 2026-04-06 13:15:16,434:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,435:      pdf_renderer.py:  470: printSegment: Morning:
+   DEBUG: 2026-04-06 13:15:16,435:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,436:      pdf_renderer.py:  470: printSegment: Fushimi Inari Shrine
+   DEBUG: 2026-04-06 13:15:16,438:      pdf_renderer.py:  470: printSegment:  at sunrise (6 AM — beat the crowds). 10,000 vermillion torii gates
+   DEBUG: 2026-04-06 13:15:16,438:      pdf_renderer.py:  470: printSegment: snaking up a mountain. Iconic.
+   DEBUG: 2026-04-06 13:15:16,439:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,439:      pdf_renderer.py:  470: printSegment: Mid-morning:
+   DEBUG: 2026-04-06 13:15:16,440:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,440:      pdf_renderer.py:  470: printSegment: Kinkaku-ji
+   DEBUG: 2026-04-06 13:15:16,441:      pdf_renderer.py:  470: printSegment:  (Golden Temple) — the gold-leaf-coated temple reflecting in the mirror
+   DEBUG: 2026-04-06 13:15:16,441:      pdf_renderer.py:  470: printSegment: pond.
+   DEBUG: 2026-04-06 13:15:16,442:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,442:      pdf_renderer.py:  470: printSegment: Afternoon:
+   DEBUG: 2026-04-06 13:15:16,443:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,443:      pdf_renderer.py:  470: printSegment: Arashiyama Bamboo Grove
+   DEBUG: 2026-04-06 13:15:16,444:      pdf_renderer.py:  470: printSegment:  — walk through towering bamboo forests. Then 
+   DEBUG: 2026-04-06 13:15:16,444:      pdf_renderer.py:  470: printSegment: private
+   DEBUG: 2026-04-06 13:15:16,445:      pdf_renderer.py:  470: printSegment: rickshaw ride
+   DEBUG: 2026-04-06 13:15:16,446:      pdf_renderer.py:  470: printSegment:  through the grove. Porsche 911 Turbo S picks you up at the exit for a cruise along the
+   DEBUG: 2026-04-06 13:15:16,446:      pdf_renderer.py:  470: printSegment: Arashiyama hill roads.
+   DEBUG: 2026-04-06 13:15:16,447:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,447:      pdf_renderer.py:  470: printSegment: Evening:
+   DEBUG: 2026-04-06 13:15:16,448:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,448:      pdf_renderer.py:  470: printSegment: Private geisha dinner in Gion.
+   DEBUG: 2026-04-06 13:15:16,452:      pdf_renderer.py:  470: printSegment:  A maiko/geiko performs traditional dances and games
+   DEBUG: 2026-04-06 13:15:16,452:      pdf_renderer.py:  470: printSegment: while you dine on kaiseki. Budget: ¥500,000-800,000 (~₹2.8-4.5L) for a private group of 7.
+   DEBUG: 2026-04-06 13:15:16,453:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,453:      pdf_renderer.py:  470: printSegment: Night:
+   DEBUG: 2026-04-06 13:15:16,454:      pdf_renderer.py:  470: printSegment:  Walk through 
+   DEBUG: 2026-04-06 13:15:16,454:      pdf_renderer.py:  470: printSegment: Pontocho Alley
+   DEBUG: 2026-04-06 13:15:16,455:      pdf_renderer.py:  470: printSegment:  — narrow lantern-lit dining street along the river.
+   DEBUG: 2026-04-06 13:15:16,455:      pdf_renderer.py:  470: printSegment: Day 7 — Kyoto Grand Tour
+   DEBUG: 2026-04-06 13:15:16,456:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,456:      pdf_renderer.py:  470: printSegment: Morning:
+   DEBUG: 2026-04-06 13:15:16,457:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,457:      pdf_renderer.py:  470: printSegment: Nijo Castle
+   DEBUG: 2026-04-06 13:15:16,458:      pdf_renderer.py:  470: printSegment:  — the 
+   DEBUG: 2026-04-06 13:15:16,458:      pdf_renderer.py:  470: printSegment: "
+   DEBUG: 2026-04-06 13:15:16,459:      pdf_renderer.py:  470: printSegment: nightingale floors
+   DEBUG: 2026-04-06 13:15:16,459:      pdf_renderer.py:  470: printSegment: "
+   DEBUG: 2026-04-06 13:15:16,460:      pdf_renderer.py:  470: printSegment:  that squeak to warn of intruders. Then 
+   DEBUG: 2026-04-06 13:15:16,460:      pdf_renderer.py:  470: printSegment: Philosopher
+   DEBUG: 2026-04-06 13:15:16,461:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,461:      pdf_renderer.py:  470: printSegment: s
+   DEBUG: 2026-04-06 13:15:16,461:      pdf_renderer.py:  470: printSegment: Path
+   DEBUG: 2026-04-06 13:15:16,462:      pdf_renderer.py:  470: printSegment:  — a serene canal-side walk through temple districts.
+   DEBUG: 2026-04-06 13:15:16,463:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,463:      pdf_renderer.py:  470: printSegment: Afternoon:
+   DEBUG: 2026-04-06 13:15:16,463:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,464:      pdf_renderer.py:  470: printSegment: Tea ceremony experience
+   DEBUG: 2026-04-06 13:15:16,465:      pdf_renderer.py:  470: printSegment:  — private session with a tea master in a 400-year-old tea house.
+   DEBUG: 2026-04-06 13:15:16,466:      pdf_renderer.py:  470: printSegment: Budget: ¥50,000-100,000 for group.
+   DEBUG: 2026-04-06 13:15:16,466:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,467:      pdf_renderer.py:  470: printSegment: Afternoon:
+   DEBUG: 2026-04-06 13:15:16,467:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,468:      pdf_renderer.py:  470: printSegment: Nishiki Market
+   DEBUG: 2026-04-06 13:15:16,468:      pdf_renderer.py:  470: printSegment:  — 
+   DEBUG: 2026-04-06 13:15:16,469:      pdf_renderer.py:  470: printSegment: "
+   DEBUG: 2026-04-06 13:15:16,469:      pdf_renderer.py:  470: printSegment: Kyoto
+   DEBUG: 2026-04-06 13:15:16,470:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,470:      pdf_renderer.py:  470: printSegment: s Kitchen.
+   DEBUG: 2026-04-06 13:15:16,471:      pdf_renderer.py:  470: printSegment: "
+   DEBUG: 2026-04-06 13:15:16,472:      pdf_renderer.py:  470: printSegment:  Sample matcha everything, wagyu skewers, fresh
+   DEBUG: 2026-04-06 13:15:16,472:      pdf_renderer.py:  470: printSegment: yuba (tofu skin).
+   DEBUG: 2026-04-06 13:15:16,473:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,473:      pdf_renderer.py:  470: printSegment: Evening:
+   DEBUG: 2026-04-06 13:15:16,474:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,474:      pdf_renderer.py:  470: printSegment: Drive to the Kyoto mountain roads
+   DEBUG: 2026-04-06 13:15:16,476:      pdf_renderer.py:  470: printSegment:  in the 911 Turbo. The touge (mountain pass) roads
+   DEBUG: 2026-04-06 13:15:16,476:      pdf_renderer.py:  470: printSegment: around Kyoto are legendary in JDM culture.
+   DEBUG: 2026-04-06 13:15:16,477:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,477:      pdf_renderer.py:  470: printSegment: Dinner:
+   DEBUG: 2026-04-06 13:15:16,478:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,478:      pdf_renderer.py:  470: printSegment: Kikunoi Honten
+   DEBUG: 2026-04-06 13:15:16,479:      pdf_renderer.py:  470: printSegment:  — 3 Michelin stars. One of Kyoto
+   DEBUG: 2026-04-06 13:15:16,480:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,481:      pdf_renderer.py:  470: printSegment: s greatest kaiseki restaurants. Budget:
+   DEBUG: 2026-04-06 13:15:16,481:      pdf_renderer.py:  470: printSegment: ¥60,000-100,000 for 7.
+   DEBUG: 2026-04-06 13:15:16,482:      pdf_renderer.py:  470: printSegment: Day 8 — Kyoto → Osaka
+   DEBUG: 2026-04-06 13:15:16,482:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,483:      pdf_renderer.py:  470: printSegment: Morning:
+   DEBUG: 2026-04-06 13:15:16,483:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,484:      pdf_renderer.py:  470: printSegment: Sanjusangendo
+   DEBUG: 2026-04-06 13:15:16,485:      pdf_renderer.py:  470: printSegment:  — 1,001 golden Buddha statues in a single hall. Jaw-dropping.
+   DEBUG: 2026-04-06 13:15:16,485:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,486:      pdf_renderer.py:  470: printSegment: Midday:
+   DEBUG: 2026-04-06 13:15:16,486:      pdf_renderer.py:  470: printSegment:  Check out of Ritz-Carlton Kyoto. Drive to Osaka (45 min in the AMG GT).
+   DEBUG: 2026-04-06 13:15:16,487:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,487:      pdf_renderer.py:  470: printSegment: Check-in:
+   DEBUG: 2026-04-06 13:15:16,488:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,489:      pdf_renderer.py:  470: printSegment: The St. Regis Osaka.
+   DEBUG: 2026-04-06 13:15:16,489:      pdf_renderer.py:  470: printSegment:  Butler unpacks your bags.
+   DEBUG: 2026-04-06 13:15:16,490:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,490:      pdf_renderer.py:  470: printSegment: Afternoon:
+   DEBUG: 2026-04-06 13:15:16,491:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,491:      pdf_renderer.py:  470: printSegment: Osaka Castle
+   DEBUG: 2026-04-06 13:15:16,492:      pdf_renderer.py:  470: printSegment:  — Japan
+   DEBUG: 2026-04-06 13:15:16,492:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,493:      pdf_renderer.py:  470: printSegment: s most famous castle, surrounded by a moat and park.
+   DEBUG: 2026-04-06 13:15:16,494:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,494:      pdf_renderer.py:  470: printSegment: Evening:
+   DEBUG: 2026-04-06 13:15:16,495:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,495:      pdf_renderer.py:  470: printSegment: Dotonbori
+   DEBUG: 2026-04-06 13:15:16,496:      pdf_renderer.py:  470: printSegment:  — Osaka
+   DEBUG: 2026-04-06 13:15:16,496:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,497:      pdf_renderer.py:  470: printSegment: s neon-drenched food street. This is where Japan
+   DEBUG: 2026-04-06 13:15:16,498:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,504:      pdf_renderer.py:  470: printSegment: s BEST street food
+   DEBUG: 2026-04-06 13:15:16,509:      pdf_renderer.py:  470: printSegment: lives: takoyaki (octopus balls), okonomiyaki (savory pancakes), kushikatsu (deep-fried skewers). Go
+   DEBUG: 2026-04-06 13:15:16,510:      pdf_renderer.py:  470: printSegment: wild. Budget: almost nothing — street food is cheap even at the best spots.
+   DEBUG: 2026-04-06 13:15:16,510:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,511:      pdf_renderer.py:  470: printSegment: Night:
+   DEBUG: 2026-04-06 13:15:16,511:      pdf_renderer.py:  470: printSegment:  Osaka nightlife in 
+   DEBUG: 2026-04-06 13:15:16,512:      pdf_renderer.py:  470: printSegment: Shinsaibashi/Namba
+   DEBUG: 2026-04-06 13:15:16,513:      pdf_renderer.py:  470: printSegment:  — Japan
+   DEBUG: 2026-04-06 13:15:16,513:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,514:      pdf_renderer.py:  470: printSegment: s most energetic nightlife district outside
+   DEBUG: 2026-04-06 13:15:16,514:      pdf_renderer.py:  470: printSegment: Tokyo.
+   DEBUG: 2026-04-06 13:15:16,515:      pdf_renderer.py:  470: printSegment: Day 9 — Osaka Food + Culture Day
+   DEBUG: 2026-04-06 13:15:16,516:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,516:      pdf_renderer.py:  470: printSegment: Morning:
+   DEBUG: 2026-04-06 13:15:16,517:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,518:      pdf_renderer.py:  470: printSegment: Kuromon Market
+   DEBUG: 2026-04-06 13:15:16,518:      pdf_renderer.py:  470: printSegment:  — 
+   DEBUG: 2026-04-06 13:15:16,519:      pdf_renderer.py:  470: printSegment: "
+   DEBUG: 2026-04-06 13:15:16,519:      pdf_renderer.py:  470: printSegment: Osaka
+   DEBUG: 2026-04-06 13:15:16,520:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,520:      pdf_renderer.py:  470: printSegment: s Kitchen.
+   DEBUG: 2026-04-06 13:15:16,521:      pdf_renderer.py:  470: printSegment: "
+   DEBUG: 2026-04-06 13:15:16,522:      pdf_renderer.py:  470: printSegment:  Fresh sashimi, A5 wagyu, sea urchin, king crab — all
+   DEBUG: 2026-04-06 13:15:16,523:      pdf_renderer.py:  470: printSegment: eaten standing at market stalls.
+   DEBUG: 2026-04-06 13:15:16,524:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,524:      pdf_renderer.py:  470: printSegment: Afternoon:
+   DEBUG: 2026-04-06 13:15:16,525:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,525:      pdf_renderer.py:  470: printSegment: Instant Ramen Museum
+   DEBUG: 2026-04-06 13:15:16,526:      pdf_renderer.py:  470: printSegment:  — make your own custom Cup Noodle (fun for the group). Then 
+   DEBUG: 2026-04-06 13:15:16,527:      pdf_renderer.py:  470: printSegment: Shinsekai district
+   DEBUG: 2026-04-06 13:15:16,528:      pdf_renderer.py:  470: printSegment:  — retro Osaka at its most authentic.
+   DEBUG: 2026-04-06 13:15:16,528:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,529:      pdf_renderer.py:  470: printSegment: Evening:
+   DEBUG: 2026-04-06 13:15:16,529:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,530:      pdf_renderer.py:  470: printSegment: Private A5 Wagyu Teppanyaki dinner
+   DEBUG: 2026-04-06 13:15:16,534:      pdf_renderer.py:  470: printSegment:  — a personal chef grills the finest Kobe/Matsusaka
+   DEBUG: 2026-04-06 13:15:16,535:      pdf_renderer.py:  470: printSegment: beef on a steel griddle in front of you. Budget: ¥300,000-500,000 for 7 at a top teppanyaki restaurant.
+   DEBUG: 2026-04-06 13:15:16,536:      pdf_renderer.py:  470: printSegment: Day 10 — Osaka → Fly to Hokkaido
+   DEBUG: 2026-04-06 13:15:16,537:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,537:      pdf_renderer.py:  470: printSegment: Morning:
+   DEBUG: 2026-04-06 13:15:16,538:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,539:      pdf_renderer.py:  470: printSegment: Osaka Aquarium Kaiyukan
+   DEBUG: 2026-04-06 13:15:16,539:      pdf_renderer.py:  470: printSegment:  — one of the world
+   DEBUG: 2026-04-06 13:15:16,540:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,541:      pdf_renderer.py:  470: printSegment: s largest aquariums. Whale sharks.
+   DEBUG: 2026-04-06 13:15:16,541:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,542:      pdf_renderer.py:  470: printSegment: Midday:
+   DEBUG: 2026-04-06 13:15:16,542:      pdf_renderer.py:  470: printSegment:  Drop cars. Head to Kansai/Itami Airport.
+   DEBUG: 2026-04-06 13:15:16,543:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,543:      pdf_renderer.py:  470: printSegment: Private jet:
+   DEBUG: 2026-04-06 13:15:16,544:      pdf_renderer.py:  470: printSegment:  2-hr hop to New Chitose Airport (Sapporo)
+   DEBUG: 2026-04-06 13:15:16,544:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,545:      pdf_renderer.py:  470: printSegment: First class:
+   DEBUG: 2026-04-06 13:15:16,545:      pdf_renderer.py:  470: printSegment:  ANA/JAL domestic first to Sapporo (~2.5 hrs)
+   DEBUG: 2026-04-06 13:15:16,546:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,546:      pdf_renderer.py:  470: printSegment: Afternoon:
+   DEBUG: 2026-04-06 13:15:16,547:      pdf_renderer.py:  470: printSegment:  Arrive Sapporo. GT-R NISMO + Maybach GLS + Alphard waiting.
+   DEBUG: 2026-04-06 13:15:16,547:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,547:      pdf_renderer.py:  470: printSegment: Drive:
+   DEBUG: 2026-04-06 13:15:16,548:      pdf_renderer.py:  470: printSegment:  Sapporo → Niseko (2.5 hrs). Epic drive through Hokkaido
+   DEBUG: 2026-04-06 13:15:16,548:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,549:      pdf_renderer.py:  470: printSegment: s mountains.
+   DEBUG: 2026-04-06 13:15:16,549:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,550:      pdf_renderer.py:  470: printSegment: Check-in:
+   DEBUG: 2026-04-06 13:15:16,550:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,551:      pdf_renderer.py:  470: printSegment: Zaborin Ryokan.
+   DEBUG: 2026-04-06 13:15:16,551:      pdf_renderer.py:  470: printSegment:  Private villa with personal onsen.
+   DEBUG: 2026-04-06 13:15:16,551:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,552:      pdf_renderer.py:  470: printSegment: Evening:
+   DEBUG: 2026-04-06 13:15:16,553:      pdf_renderer.py:  470: printSegment:  Multi-course kaiseki dinner at Zaborin (included). Private onsen soak after.
+   DEBUG: 2026-04-06 13:15:16,553:      pdf_renderer.py:  470: printSegment: 🏔️ PROVINCE 3: HOKKAIDO (Days 11–15)
+   DEBUG: 2026-04-06 13:15:16,554:      pdf_renderer.py:  470: printSegment: Day 11 — Niseko Adventure Day
+   DEBUG: 2026-04-06 13:15:16,555:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,555:      pdf_renderer.py:  470: printSegment: Morning:
+   DEBUG: 2026-04-06 13:15:16,555:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,556:      pdf_renderer.py:  470: printSegment: White-water rafting
+   DEBUG: 2026-04-06 13:15:16,557:      pdf_renderer.py:  470: printSegment:  on the Shiribetsu River. Crystal clear glacial water, dramatic
+   DEBUG: 2026-04-06 13:15:16,557:      pdf_renderer.py:  470: printSegment: gorges.
+   DEBUG: 2026-04-06 13:15:16,558:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,558:      pdf_renderer.py:  470: printSegment: Afternoon:
+   DEBUG: 2026-04-06 13:15:16,559:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,559:      pdf_renderer.py:  470: printSegment: ATV / Off-road tour
+   DEBUG: 2026-04-06 13:15:16,560:      pdf_renderer.py:  470: printSegment:  through Niseko
+   DEBUG: 2026-04-06 13:15:16,560:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,561:      pdf_renderer.py:  470: printSegment: s backcountry trails. Lush green forests (summer)
+   DEBUG: 2026-04-06 13:15:16,562:      pdf_renderer.py:  470: printSegment: or snow fields (winter).
+   DEBUG: 2026-04-06 13:15:16,562:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,563:      pdf_renderer.py:  470: printSegment: Evening:
+   DEBUG: 2026-04-06 13:15:16,563:      pdf_renderer.py:  470: printSegment:  Drive the GT-R NISMO through Niseko
+   DEBUG: 2026-04-06 13:15:16,564:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,564:      pdf_renderer.py:  470: printSegment: s mountain passes — 
+   DEBUG: 2026-04-06 13:15:16,565:      pdf_renderer.py:  470: printSegment: Panorama Line
+   DEBUG: 2026-04-06 13:15:16,566:      pdf_renderer.py:  470: printSegment:  road with
+   DEBUG: 2026-04-06 13:15:16,566:      pdf_renderer.py:  470: printSegment: views of Mt. Yotei (Hokkaido
+   DEBUG: 2026-04-06 13:15:16,567:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,567:      pdf_renderer.py:  470: printSegment: s Mt. Fuji).
+   DEBUG: 2026-04-06 13:15:16,568:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,568:      pdf_renderer.py:  470: printSegment: Dinner:
+   DEBUG: 2026-04-06 13:15:16,569:      pdf_renderer.py:  470: printSegment:  Kaiseki at Zaborin. Best meal of the trip might happen here — Hokkaido
+   DEBUG: 2026-04-06 13:15:16,569:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,570:      pdf_renderer.py:  470: printSegment: s seafood is Japan
+   DEBUG: 2026-04-06 13:15:16,570:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,571:      pdf_renderer.py:  470: printSegment: s
+   DEBUG: 2026-04-06 13:15:16,571:      pdf_renderer.py:  470: printSegment: finest.
+   DEBUG: 2026-04-06 13:15:16,572:      pdf_renderer.py:  470: printSegment: Day 12 — Shakotan Peninsula Drive
+   DEBUG: 2026-04-06 13:15:16,572:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,573:      pdf_renderer.py:  470: printSegment: THE DRIVE:
+   DEBUG: 2026-04-06 13:15:16,573:      pdf_renderer.py:  470: printSegment:  GT-R NISMO + convoy ride through 
+   DEBUG: 2026-04-06 13:15:16,574:      pdf_renderer.py:  470: printSegment: Shakotan Peninsula
+   DEBUG: 2026-04-06 13:15:16,574:      pdf_renderer.py:  470: printSegment:  — Hokkaido
+   DEBUG: 2026-04-06 13:15:16,575:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,577:      pdf_renderer.py:  470: printSegment: s most stunning
+   DEBUG: 2026-04-06 13:15:16,578:      pdf_renderer.py:  470: printSegment: coastal road. Turquoise blue ocean, dramatic cliffs, Cape Kamui at the tip. This is Japan
+   DEBUG: 2026-04-06 13:15:16,578:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,579:      pdf_renderer.py:  470: printSegment: s equivalent
+   DEBUG: 2026-04-06 13:15:16,580:      pdf_renderer.py:  470: printSegment: of the Amalfi Coast.
+   DEBUG: 2026-04-06 13:15:16,580:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,581:      pdf_renderer.py:  470: printSegment: Distance:
+   DEBUG: 2026-04-06 13:15:16,581:      pdf_renderer.py:  470: printSegment:  ~200 km loop from Niseko. 5-6 hours with stops.
+   DEBUG: 2026-04-06 13:15:16,582:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,582:      pdf_renderer.py:  470: printSegment: Lunch:
+   DEBUG: 2026-04-06 13:15:16,585:      pdf_renderer.py:  470: printSegment:  Fresh uni (sea urchin) at a roadside shack — Shakotan is the uni capital of Japan. ¥3,000 for a
+   DEBUG: 2026-04-06 13:15:16,585:      pdf_renderer.py:  470: printSegment: bowl that would cost ₹15,000 in Mumbai.
+   DEBUG: 2026-04-06 13:15:16,586:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,586:      pdf_renderer.py:  470: printSegment: Evening:
+   DEBUG: 2026-04-06 13:15:16,587:      pdf_renderer.py:  470: printSegment:  Return to Zaborin. Onsen. Whisky tasting — Hokkaido is home to Japan
+   DEBUG: 2026-04-06 13:15:16,588:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,588:      pdf_renderer.py:  470: printSegment: s best whisky
+   DEBUG: 2026-04-06 13:15:16,589:      pdf_renderer.py:  470: printSegment: distilleries.
+   DEBUG: 2026-04-06 13:15:16,589:      pdf_renderer.py:  470: printSegment: Day 13 — Niseko → Furano
+   DEBUG: 2026-04-06 13:15:16,590:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,590:      pdf_renderer.py:  470: printSegment: Morning:
+   DEBUG: 2026-04-06 13:15:16,591:      pdf_renderer.py:  470: printSegment:  Check out of Zaborin. Drive to Furano (2.5 hrs through stunning Hokkaido countryside).
+   DEBUG: 2026-04-06 13:15:16,592:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,592:      pdf_renderer.py:  470: printSegment: En route:
+   DEBUG: 2026-04-06 13:15:16,593:      pdf_renderer.py:  470: printSegment:  Stop at 
+   DEBUG: 2026-04-06 13:15:16,593:      pdf_renderer.py:  470: printSegment: Yubari
+   DEBUG: 2026-04-06 13:15:16,594:      pdf_renderer.py:  470: printSegment:  — famous for the world
+   DEBUG: 2026-04-06 13:15:16,594:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,596:      pdf_renderer.py:  470: printSegment: s most expensive melons (a pair once sold for ¥5
+   DEBUG: 2026-04-06 13:15:16,597:      pdf_renderer.py:  470: printSegment: million at auction). Buy one for the group: ¥10,000-30,000.
+   DEBUG: 2026-04-06 13:15:16,598:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,598:      pdf_renderer.py:  470: printSegment: Check-in:
+   DEBUG: 2026-04-06 13:15:16,599:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,599:      pdf_renderer.py:  470: printSegment: Hoshino Resorts TOMAMU.
+   DEBUG: 2026-04-06 13:15:16,600:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,600:      pdf_renderer.py:  470: printSegment: Afternoon:
+   DEBUG: 2026-04-06 13:15:16,601:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,601:      pdf_renderer.py:  470: printSegment: Farm Tomita Lavender Fields
+   DEBUG: 2026-04-06 13:15:16,603:      pdf_renderer.py:  470: printSegment:  — endless purple lavender fields against mountain
+   DEBUG: 2026-04-06 13:15:16,604:      pdf_renderer.py:  470: printSegment: backdrops. Iconic Hokkaido image. Lavender ice cream.
+   DEBUG: 2026-04-06 13:15:16,604:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,605:      pdf_renderer.py:  470: printSegment: Evening:
+   DEBUG: 2026-04-06 13:15:16,606:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,606:      pdf_renderer.py:  470: printSegment: Cloud Sea Terrace
+   DEBUG: 2026-04-06 13:15:16,608:      pdf_renderer.py:  470: printSegment:  experience at TOMAMU — wake at 4 AM to ride a gondola above the
+   DEBUG: 2026-04-06 13:15:16,609:      pdf_renderer.py:  470: printSegment: clouds at sunrise. Surreal. (Best in early summer.)
+   DEBUG: 2026-04-06 13:15:16,610:      pdf_renderer.py:  470: printSegment: Day 14 — Hokkaido Wildlife + Nature
+   DEBUG: 2026-04-06 13:15:16,610:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,611:      pdf_renderer.py:  470: printSegment: Morning:
+   DEBUG: 2026-04-06 13:15:16,611:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,612:      pdf_renderer.py:  470: printSegment: Blue Pond (Biei)
+   DEBUG: 2026-04-06 13:15:16,613:      pdf_renderer.py:  470: printSegment:  — an electric-blue pond surrounded by birch trees. Apple used this as an
+   DEBUG: 2026-04-06 13:15:16,614:      pdf_renderer.py:  470: printSegment: iPhone wallpaper. It
+   DEBUG: 2026-04-06 13:15:16,615:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,615:      pdf_renderer.py:  470: printSegment: s real and even more stunning in person.
+   DEBUG: 2026-04-06 13:15:16,616:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,616:      pdf_renderer.py:  470: printSegment: Afternoon:
+   DEBUG: 2026-04-06 13:15:16,617:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,618:      pdf_renderer.py:  470: printSegment: Patchwork Road (Biei)
+   DEBUG: 2026-04-06 13:15:16,621:      pdf_renderer.py:  470: printSegment:  — rolling hills of multicolored crops — yellow canola, green wheat,
+   DEBUG: 2026-04-06 13:15:16,622:      pdf_renderer.py:  470: printSegment: purple lavender — stitched together like a quilt. Drive through in the Maybach GLS.
+   DEBUG: 2026-04-06 13:15:16,623:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,623:      pdf_renderer.py:  470: printSegment: Evening:
+   DEBUG: 2026-04-06 13:15:16,624:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,625:      pdf_renderer.py:  470: printSegment: Asahikawa
+   DEBUG: 2026-04-06 13:15:16,625:      pdf_renderer.py:  470: printSegment:  — visit 
+   DEBUG: 2026-04-06 13:15:16,626:      pdf_renderer.py:  470: printSegment: Otokoyama Sake Brewery
+   DEBUG: 2026-04-06 13:15:16,626:      pdf_renderer.py:  470: printSegment:  for private sake tasting.
+   DEBUG: 2026-04-06 13:15:16,627:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,628:      pdf_renderer.py:  470: printSegment: Dinner:
+   DEBUG: 2026-04-06 13:15:16,628:      pdf_renderer.py:  470: printSegment:  Hokkaido
+   DEBUG: 2026-04-06 13:15:16,629:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,629:      pdf_renderer.py:  470: printSegment: s famous 
+   DEBUG: 2026-04-06 13:15:16,630:      pdf_renderer.py:  470: printSegment: Genghis Khan BBQ (Jingisukan)
+   DEBUG: 2026-04-06 13:15:16,631:      pdf_renderer.py:  470: printSegment:  — grilled lamb on a helmet-shaped
+   DEBUG: 2026-04-06 13:15:16,632:      pdf_renderer.py:  470: printSegment: grill. Unique to Hokkaido.
+   DEBUG: 2026-04-06 13:15:16,633:      pdf_renderer.py:  470: printSegment: Day 15 — Hokkaido → Fly to Okinawa
+   DEBUG: 2026-04-06 13:15:16,633:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,634:      pdf_renderer.py:  470: printSegment: Morning:
+   DEBUG: 2026-04-06 13:15:16,634:      pdf_renderer.py:  470: printSegment:  Last Hokkaido drive. Cruising through the countryside.
+   DEBUG: 2026-04-06 13:15:16,635:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,635:      pdf_renderer.py:  470: printSegment: Midday:
+   DEBUG: 2026-04-06 13:15:16,636:      pdf_renderer.py:  470: printSegment:  Drive to New Chitose Airport.
+   DEBUG: 2026-04-06 13:15:16,636:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,636:      pdf_renderer.py:  470: printSegment: Private jet:
+   DEBUG: 2026-04-06 13:15:16,637:      pdf_renderer.py:  470: printSegment:  3.5-hr hop to Naha, Okinawa
+   DEBUG: 2026-04-06 13:15:16,637:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,638:      pdf_renderer.py:  470: printSegment: First class:
+   DEBUG: 2026-04-06 13:15:16,638:      pdf_renderer.py:  470: printSegment:  ANA/JAL via Tokyo connection (~5-6 hrs total)
+   DEBUG: 2026-04-06 13:15:16,639:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,639:      pdf_renderer.py:  470: printSegment: Afternoon:
+   DEBUG: 2026-04-06 13:15:16,640:      pdf_renderer.py:  470: printSegment:  Arrive Okinawa. McLaren 720S Spider + Cullinan + LX 600 waiting.
+   DEBUG: 2026-04-06 13:15:16,640:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,641:      pdf_renderer.py:  470: printSegment: Drive:
+   DEBUG: 2026-04-06 13:15:16,641:      pdf_renderer.py:  470: printSegment:  Naha → Taketomi Island (via ferry from Ishigaki — short domestic flight Naha → Ishigaki first).
+   DEBUG: 2026-04-06 13:15:16,642:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,642:      pdf_renderer.py:  470: printSegment: Check-in:
+   DEBUG: 2026-04-06 13:15:16,643:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,643:      pdf_renderer.py:  470: printSegment: Hoshinoya Taketomi Island.
+   DEBUG: 2026-04-06 13:15:16,644:      pdf_renderer.py:  470: printSegment:  Private villa in a traditional Okinawan village.
+   DEBUG: 2026-04-06 13:15:16,644:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,644:      pdf_renderer.py:  470: printSegment: Evening:
+   DEBUG: 2026-04-06 13:15:16,645:      pdf_renderer.py:  470: printSegment:  Walk the coral sand beaches at sunset. Dinner at the resort — Okinawan-Japanese fusion
+   DEBUG: 2026-04-06 13:15:16,646:      pdf_renderer.py:  470: printSegment: cuisine.
+   DEBUG: 2026-04-06 13:15:16,647:      pdf_renderer.py:  470: printSegment: 🏝️ PROVINCE 4: OKINAWA (Days 16–20)
+   DEBUG: 2026-04-06 13:15:16,647:      pdf_renderer.py:  470: printSegment: Day 16 — Taketomi Island Paradise
+   DEBUG: 2026-04-06 13:15:16,648:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,648:      pdf_renderer.py:  470: printSegment: Morning:
+   DEBUG: 2026-04-06 13:15:16,649:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,649:      pdf_renderer.py:  470: printSegment: Water buffalo cart ride
+   DEBUG: 2026-04-06 13:15:16,650:      pdf_renderer.py:  470: printSegment:  through the village — Taketomi
+   DEBUG: 2026-04-06 13:15:16,650:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,651:      pdf_renderer.py:  470: printSegment: s signature experience. Flowers
+   DEBUG: 2026-04-06 13:15:16,652:      pdf_renderer.py:  470: printSegment: everywhere, coral stone walls, absolute serenity.
+   DEBUG: 2026-04-06 13:15:16,652:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,653:      pdf_renderer.py:  470: printSegment: Late Morning:
+   DEBUG: 2026-04-06 13:15:16,653:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,654:      pdf_renderer.py:  470: printSegment: Kaiji Beach
+   DEBUG: 2026-04-06 13:15:16,654:      pdf_renderer.py:  470: printSegment:  — star-shaped sand grains. Snorkeling in crystal-clear coral reefs.
+   DEBUG: 2026-04-06 13:15:16,655:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,655:      pdf_renderer.py:  470: printSegment: Afternoon:
+   DEBUG: 2026-04-06 13:15:16,656:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,656:      pdf_renderer.py:  470: printSegment: Private glass-bottom boat tour
+   DEBUG: 2026-04-06 13:15:16,657:      pdf_renderer.py:  470: printSegment:  over the coral reef. Marine turtles, tropical fish, vibrant
+   DEBUG: 2026-04-06 13:15:16,658:      pdf_renderer.py:  470: printSegment: coral.
+   DEBUG: 2026-04-06 13:15:16,658:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,658:      pdf_renderer.py:  470: printSegment: Evening:
+   DEBUG: 2026-04-06 13:15:16,659:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,659:      pdf_renderer.py:  470: printSegment: Sunset from Nishi Pier
+   DEBUG: 2026-04-06 13:15:16,660:      pdf_renderer.py:  470: printSegment:  — one of Japan
+   DEBUG: 2026-04-06 13:15:16,660:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,661:      pdf_renderer.py:  470: printSegment: s most beautiful sunset spots. Private beach dinner
+   DEBUG: 2026-04-06 13:15:16,662:      pdf_renderer.py:  470: printSegment: arranged by Hoshinoya.
+   DEBUG: 2026-04-06 13:15:16,663:      pdf_renderer.py:  470: printSegment: Day 17 — Island Hopping
+   DEBUG: 2026-04-06 13:15:16,663:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,663:      pdf_renderer.py:  470: printSegment: Morning:
+   DEBUG: 2026-04-06 13:15:16,664:      pdf_renderer.py:  470: printSegment:  Boat to 
+   DEBUG: 2026-04-06 13:15:16,665:      pdf_renderer.py:  470: printSegment: Iriomote Island
+   DEBUG: 2026-04-06 13:15:16,665:      pdf_renderer.py:  470: printSegment:  — Japan
+   DEBUG: 2026-04-06 13:15:16,665:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,666:      pdf_renderer.py:  470: printSegment: s Amazon. 90% covered in subtropical jungle, mangrove
+   DEBUG: 2026-04-06 13:15:16,667:      pdf_renderer.py:  470: printSegment: rivers, waterfalls.
+   DEBUG: 2026-04-06 13:15:16,667:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,668:      pdf_renderer.py:  470: printSegment: Activity:
+   DEBUG: 2026-04-06 13:15:16,668:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,669:      pdf_renderer.py:  470: printSegment: Kayaking through mangrove forests
+   DEBUG: 2026-04-06 13:15:16,669:      pdf_renderer.py:  470: printSegment:  → hike to 
+   DEBUG: 2026-04-06 13:15:16,670:      pdf_renderer.py:  470: printSegment: Pinaisara Waterfall
+   DEBUG: 2026-04-06 13:15:16,671:      pdf_renderer.py:  470: printSegment:  (Okinawa
+   DEBUG: 2026-04-06 13:15:16,671:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,672:      pdf_renderer.py:  470: printSegment: s tallest,
+   DEBUG: 2026-04-06 13:15:16,673:      pdf_renderer.py:  470: printSegment: 55m). Swimming in the pool at the base.
+   DEBUG: 2026-04-06 13:15:16,673:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,674:      pdf_renderer.py:  470: printSegment: Afternoon:
+   DEBUG: 2026-04-06 13:15:16,674:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,675:      pdf_renderer.py:  470: printSegment: Snorkeling at Barasu Island
+   DEBUG: 2026-04-06 13:15:16,676:      pdf_renderer.py:  470: printSegment:  — a tiny island made entirely of coral fragments. Surrounded
+   DEBUG: 2026-04-06 13:15:16,677:      pdf_renderer.py:  470: printSegment: by sea turtles.
+   DEBUG: 2026-04-06 13:15:16,677:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,678:      pdf_renderer.py:  470: printSegment: Evening:
+   DEBUG: 2026-04-06 13:15:16,678:      pdf_renderer.py:  470: printSegment:  Return to Taketomi. Traditional Okinawan 
+   DEBUG: 2026-04-06 13:15:16,679:      pdf_renderer.py:  470: printSegment: sanshin (3-stringed instrument)
+   DEBUG: 2026-04-06 13:15:16,680:      pdf_renderer.py:  470: printSegment: performance
+   DEBUG: 2026-04-06 13:15:16,680:      pdf_renderer.py:  470: printSegment:  at the resort.
+   DEBUG: 2026-04-06 13:15:16,681:      pdf_renderer.py:  470: printSegment: Day 18 — Taketomi → Main Okinawa Island
+   DEBUG: 2026-04-06 13:15:16,681:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,682:      pdf_renderer.py:  470: printSegment: Morning:
+   DEBUG: 2026-04-06 13:15:16,683:      pdf_renderer.py:  470: printSegment:  Last morning on Taketomi. Check out of Hoshinoya.
+   DEBUG: 2026-04-06 13:15:16,683:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,684:      pdf_renderer.py:  470: printSegment: Ferry/flight
+   DEBUG: 2026-04-06 13:15:16,684:      pdf_renderer.py:  470: printSegment:  back to Okinawa main island.
+   DEBUG: 2026-04-06 13:15:16,685:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,686:      pdf_renderer.py:  470: printSegment: Afternoon:
+   DEBUG: 2026-04-06 13:15:16,686:      pdf_renderer.py:  470: printSegment:  Pick up the 
+   DEBUG: 2026-04-06 13:15:16,687:      pdf_renderer.py:  470: printSegment: McLaren 720S Spider + Rolls Royce Cullinan
+   DEBUG: 2026-04-06 13:15:16,688:      pdf_renderer.py:  470: printSegment: . Drive north along
+   DEBUG: 2026-04-06 13:15:16,688:      pdf_renderer.py:  470: printSegment: Okinawa
+   DEBUG: 2026-04-06 13:15:16,689:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,689:      pdf_renderer.py:  470: printSegment: s coastline — Ocean Expo Park, 
+   DEBUG: 2026-04-06 13:15:16,690:      pdf_renderer.py:  470: printSegment: Churaumi Aquarium
+   DEBUG: 2026-04-06 13:15:16,691:      pdf_renderer.py:  470: printSegment:  (whale sharks, manta rays — one of the
+   DEBUG: 2026-04-06 13:15:16,691:      pdf_renderer.py:  470: printSegment: world
+   DEBUG: 2026-04-06 13:15:16,692:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,692:      pdf_renderer.py:  470: printSegment: s best aquariums).
+   DEBUG: 2026-04-06 13:15:16,693:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,694:      pdf_renderer.py:  470: printSegment: Check-in:
+   DEBUG: 2026-04-06 13:15:16,694:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,695:      pdf_renderer.py:  470: printSegment: The Ritz-Carlton Okinawa.
+   DEBUG: 2026-04-06 13:15:16,696:      pdf_renderer.py:  470: printSegment:  Hilltop resort, infinity pool overlooking the East China
+   DEBUG: 2026-04-06 13:15:16,696:      pdf_renderer.py:  470: printSegment: Sea.
+   DEBUG: 2026-04-06 13:15:16,697:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,698:      pdf_renderer.py:  470: printSegment: Evening:
+   DEBUG: 2026-04-06 13:15:16,698:      pdf_renderer.py:  470: printSegment:  Sunset by the pool. Private BBQ dinner at the resort — Okinawan wagyu + fresh seafood.
+   DEBUG: 2026-04-06 13:15:16,699:      pdf_renderer.py:  470: printSegment: Day 19 — The Finale Day
+   DEBUG: 2026-04-06 13:15:16,700:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,700:      pdf_renderer.py:  470: printSegment: Morning:
+   DEBUG: 2026-04-06 13:15:16,701:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,702:      pdf_renderer.py:  470: printSegment: Cape Manzamo
+   DEBUG: 2026-04-06 13:15:16,702:      pdf_renderer.py:  470: printSegment:  — dramatic cliff formation over turquoise ocean. Then 
+   DEBUG: 2026-04-06 13:15:16,703:      pdf_renderer.py:  470: printSegment: American Village
+   DEBUG: 2026-04-06 13:15:16,706:      pdf_renderer.py:  470: printSegment:  —
+   DEBUG: 2026-04-06 13:15:16,708:      pdf_renderer.py:  470: printSegment: retro US-influenced shopping/dining district (Okinawa has a large American military presence,
+   DEBUG: 2026-04-06 13:15:16,709:      pdf_renderer.py:  470: printSegment: creating a unique cultural blend).
+   DEBUG: 2026-04-06 13:15:16,709:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,709:      pdf_renderer.py:  470: printSegment: Afternoon:
+   DEBUG: 2026-04-06 13:15:16,710:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,710:      pdf_renderer.py:  470: printSegment: McLaren 720S coastal blast
+   DEBUG: 2026-04-06 13:15:16,711:      pdf_renderer.py:  470: printSegment:  — Okinawa
+   DEBUG: 2026-04-06 13:15:16,711:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,714:      pdf_renderer.py:  470: printSegment: s Highway 58 along the West Coast. Warm wind,
+   DEBUG: 2026-04-06 13:15:16,715:      pdf_renderer.py:  470: printSegment: palm trees, Pacific Ocean. Roof down. This is the final supercar moment of the trip.
+   DEBUG: 2026-04-06 13:15:16,715:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,716:      pdf_renderer.py:  470: printSegment: Evening:
+   DEBUG: 2026-04-06 13:15:16,716:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,717:      pdf_renderer.py:  470: printSegment: FAREWELL DINNER
+   DEBUG: 2026-04-06 13:15:16,717:      pdf_renderer.py:  470: printSegment:  — Private dining room at the Ritz or a top Okinawan restaurant. 
+   DEBUG: 2026-04-06 13:15:16,718:      pdf_renderer.py:  470: printSegment: Full
+   DEBUG: 2026-04-06 13:15:16,719:      pdf_renderer.py:  470: printSegment: A5 wagyu kaiseki + Okinawan awamori (aged rice spirit) tasting.
+   DEBUG: 2026-04-06 13:15:16,720:      pdf_renderer.py:  470: printSegment:  Budget: ¥500,000-800,000 for
+   DEBUG: 2026-04-06 13:15:16,720:      pdf_renderer.py:  470: printSegment: the table.
+   DEBUG: 2026-04-06 13:15:16,720:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,721:      pdf_renderer.py:  470: printSegment: Night:
+   DEBUG: 2026-04-06 13:15:16,721:      pdf_renderer.py:  470: printSegment:  Celebrate. The trip of a lifetime deserves a proper send-off.
+   DEBUG: 2026-04-06 13:15:16,722:      pdf_renderer.py:  470: printSegment: Day 20 — Departure
+   DEBUG: 2026-04-06 13:15:16,722:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,723:      pdf_renderer.py:  470: printSegment: Morning:
+   DEBUG: 2026-04-06 13:15:16,724:      pdf_renderer.py:  470: printSegment:  Last breakfast at The Ritz. Pack up. Photo session with the Cullinan and McLaren one
+   DEBUG: 2026-04-06 13:15:16,724:      pdf_renderer.py:  470: printSegment: last time.
+   DEBUG: 2026-04-06 13:15:16,725:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,725:      pdf_renderer.py:  470: printSegment: Midday:
+   DEBUG: 2026-04-06 13:15:16,726:      pdf_renderer.py:  470: printSegment:  Drop cars. Head to Naha Airport.
+   DEBUG: 2026-04-06 13:15:16,726:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,727:      pdf_renderer.py:  470: printSegment: Private jet:
+   DEBUG: 2026-04-06 13:15:16,728:      pdf_renderer.py:  470: printSegment:  Naha → Trivandrum direct (fuel stop in Bangkok/KL). ~8-9 hours.
+   DEBUG: 2026-04-06 13:15:16,728:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,729:      pdf_renderer.py:  470: printSegment: First class:
+   DEBUG: 2026-04-06 13:15:16,729:      pdf_renderer.py:  470: printSegment:  Naha → Tokyo → Singapore → Trivandrum. ~14-16 hours total travel.
+   DEBUG: 2026-04-06 13:15:16,730:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,730:      pdf_renderer.py:  470: printSegment: Welcome home.
+   DEBUG: 2026-04-06 13:15:16,731:      pdf_renderer.py:  470: printSegment:  You
+   DEBUG: 2026-04-06 13:15:16,731:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,732:      pdf_renderer.py:  470: printSegment: ve just completed the most epic 20 days possible in Japan.
+   DEBUG: 2026-04-06 13:15:16,733:      pdf_renderer.py:  470: printSegment: 🍽️ DINING 
+   DEBUG: 2026-04-06 13:15:16,733:      pdf_renderer.py:  470: printSegment: &
+   DEBUG: 2026-04-06 13:15:16,734:      pdf_renderer.py:  470: printSegment:  EXPERIENCES BUDGET
+   DEBUG: 2026-04-06 13:15:16,734:      pdf_renderer.py:  470: printSegment: | Category | Estimated Cost (7 People, 20 Days) |
+   DEBUG: 2026-04-06 13:15:16,735:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,735:      pdf_renderer.py:  470: printSegment: |---|---|
+   DEBUG: 2026-04-06 13:15:16,736:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,737:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,737:      pdf_renderer.py:  470: printSegment: Fine Dining (10 premium dinners)
+   DEBUG: 2026-04-06 13:15:16,738:      pdf_renderer.py:  470: printSegment:  | ₹25 – 40L |
+   DEBUG: 2026-04-06 13:15:16,738:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,739:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,739:      pdf_renderer.py:  470: printSegment: Casual
+   DEBUG: 2026-04-06 13:15:16,740:      pdf_renderer.py:  470: printSegment: Dining 
+   DEBUG: 2026-04-06 13:15:16,740:      pdf_renderer.py:  470: printSegment: &
+   DEBUG: 2026-04-06 13:15:16,741:      pdf_renderer.py:  470: printSegment:  Street Food
+   DEBUG: 2026-04-06 13:15:16,741:      pdf_renderer.py:  470: printSegment:  | ₹3 – 5L |
+   DEBUG: 2026-04-06 13:15:16,742:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,742:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,743:      pdf_renderer.py:  470: printSegment: Private Experiences (geisha, sumo, tea ceremony, sake tastings)
+   DEBUG: 2026-04-06 13:15:16,744:      pdf_renderer.py:  470: printSegment:  | ₹10 – 18L |
+   DEBUG: 2026-04-06 13:15:16,744:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,745:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,746:      pdf_renderer.py:  470: printSegment: Activities (rafting, snorkeling, ATV, boat tours, museums)
+   DEBUG: 2026-04-06 13:15:16,746:      pdf_renderer.py:  470: printSegment:  | ₹5 – 8L |
+   DEBUG: 2026-04-06 13:15:16,747:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,747:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,748:      pdf_renderer.py:  470: printSegment: Shopping Budget
+   DEBUG: 2026-04-06 13:15:16,749:      pdf_renderer.py:  470: printSegment:  (luxury goods — Ginza, Osaka,
+   DEBUG: 2026-04-06 13:15:16,750:      pdf_renderer.py:  470: printSegment: tax-free) | ₹10 – 50L+ (depends on you) |
+   DEBUG: 2026-04-06 13:15:16,751:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,751:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,752:      pdf_renderer.py:  470: printSegment: Tips, Misc, Concierge Fees
+   DEBUG: 2026-04-06 13:15:16,752:      pdf_renderer.py:  470: printSegment:  | ₹3 – 5L |
+   DEBUG: 2026-04-06 13:15:16,753:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,753:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,754:      pdf_renderer.py:  470: printSegment: TOTAL (excl. shopping)
+   DEBUG: 2026-04-06 13:15:16,754:      pdf_renderer.py:  470: printSegment:  | 
+   DEBUG: 2026-04-06 13:15:16,755:      pdf_renderer.py:  470: printSegment: ₹46 – 76L
+   DEBUG: 2026-04-06 13:15:16,755:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,756:      pdf_renderer.py:  470: printSegment: [
+   DEBUG: 2026-04-06 13:15:16,756:      pdf_renderer.py:  470: printSegment: !
+   DEBUG: 2026-04-06 13:15:16,757:      pdf_renderer.py:  470: printSegment: TIP
+   DEBUG: 2026-04-06 13:15:16,757:      pdf_renderer.py:  470: printSegment: ]
+   DEBUG: 2026-04-06 13:15:16,758:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,758:      pdf_renderer.py:  470: printSegment: Japan is a no-tipping culture
+   DEBUG: 2026-04-06 13:15:16,759:      pdf_renderer.py:  470: printSegment: !
+   DEBUG: 2026-04-06 13:15:16,760:      pdf_renderer.py:  470: printSegment:  But private experiences, concierge arrangements, and premium
+   DEBUG: 2026-04-06 13:15:16,761:      pdf_renderer.py:  470: printSegment: reservations involve coordination fees.
+   DEBUG: 2026-04-06 13:15:16,762:      pdf_renderer.py:  470: printSegment: 💰 THE GRAND TOTAL
+   DEBUG: 2026-04-06 13:15:16,763:      pdf_renderer.py:  470: printSegment: Option A: Private Jet Experience
+   DEBUG: 2026-04-06 13:15:16,763:      pdf_renderer.py:  470: printSegment: | Category | Cost (₹) |
+   DEBUG: 2026-04-06 13:15:16,764:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,764:      pdf_renderer.py:  470: printSegment: |---|---|
+   DEBUG: 2026-04-06 13:15:16,765:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,765:      pdf_renderer.py:  470: printSegment: | Private Jet (all legs) | ₹3,40,00,000 – ₹4,70,00,000 |
+   DEBUG: 2026-04-06 13:15:16,766:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,767:      pdf_renderer.py:  470: printSegment: | Accommodation (20 nights, 4 rooms) |
+   DEBUG: 2026-04-06 13:15:16,768:      pdf_renderer.py:  470: printSegment: ₹59,00,000 – ₹1,02,00,000 |
+   DEBUG: 2026-04-06 13:15:16,768:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,769:      pdf_renderer.py:  470: printSegment: | Vehicle Rentals (supercars + luxury transport) | ₹33,10,000 |
+   DEBUG: 2026-04-06 13:15:16,770:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,770:      pdf_renderer.py:  470: printSegment: | Dining 
+   DEBUG: 2026-04-06 13:15:16,771:      pdf_renderer.py:  470: printSegment: &
+   DEBUG: 2026-04-06 13:15:16,771:      pdf_renderer.py:  470: printSegment:  Experiences | ₹46,00,000 –
+   DEBUG: 2026-04-06 13:15:16,772:      pdf_renderer.py:  470: printSegment: ₹76,00,000 |
+   DEBUG: 2026-04-06 13:15:16,772:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,773:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,774:      pdf_renderer.py:  470: printSegment: TOTAL (Private Jet)
+   DEBUG: 2026-04-06 13:15:16,774:      pdf_renderer.py:  470: printSegment:  | 
+   DEBUG: 2026-04-06 13:15:16,775:      pdf_renderer.py:  470: printSegment: ₹4,78,10,000 – ₹6,81,10,000
+   DEBUG: 2026-04-06 13:15:16,775:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,776:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,776:      pdf_renderer.py:  470: printSegment: | | 
+   DEBUG: 2026-04-06 13:15:16,777:      pdf_renderer.py:  470: printSegment: ~₹4.8 Cr – ₹6.8 Cr
+   DEBUG: 2026-04-06 13:15:16,778:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,778:      pdf_renderer.py:  470: printSegment: Option B: First Class Commercial
+   DEBUG: 2026-04-06 13:15:16,779:      pdf_renderer.py:  470: printSegment: | Category | Cost (₹) |
+   DEBUG: 2026-04-06 13:15:16,780:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,780:      pdf_renderer.py:  470: printSegment: |---|---|
+   DEBUG: 2026-04-06 13:15:16,781:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,781:      pdf_renderer.py:  470: printSegment: | First Class Flights (all legs) | ₹69,00,000 – ₹93,00,000 |
+   DEBUG: 2026-04-06 13:15:16,782:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,783:      pdf_renderer.py:  470: printSegment: | Accommodation (20 nights, 4
+   DEBUG: 2026-04-06 13:15:16,784:      pdf_renderer.py:  470: printSegment: rooms) | ₹59,00,000 – ₹1,02,00,000 |
+   DEBUG: 2026-04-06 13:15:16,784:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,785:      pdf_renderer.py:  470: printSegment: | Vehicle Rentals (supercars + luxury transport) | ₹33,10,000 |
+   DEBUG: 2026-04-06 13:15:16,786:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,786:      pdf_renderer.py:  470: printSegment: | Dining 
+   DEBUG: 2026-04-06 13:15:16,787:      pdf_renderer.py:  470: printSegment: &
+   DEBUG: 2026-04-06 13:15:16,788:      pdf_renderer.py:  470: printSegment:  Experiences |
+   DEBUG: 2026-04-06 13:15:16,789:      pdf_renderer.py:  470: printSegment: ₹46,00,000 – ₹76,00,000 |
+   DEBUG: 2026-04-06 13:15:16,789:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,790:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,790:      pdf_renderer.py:  470: printSegment: TOTAL (First Class)
+   DEBUG: 2026-04-06 13:15:16,791:      pdf_renderer.py:  470: printSegment:  | 
+   DEBUG: 2026-04-06 13:15:16,792:      pdf_renderer.py:  470: printSegment: ₹2,07,10,000 – ₹3,04,10,000
+   DEBUG: 2026-04-06 13:15:16,792:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,793:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,793:      pdf_renderer.py:  470: printSegment: | | 
+   DEBUG: 2026-04-06 13:15:16,794:      pdf_renderer.py:  470: printSegment: ~₹2.1 Cr – ₹3.0 Cr
+   DEBUG: 2026-04-06 13:15:16,795:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,796:      pdf_renderer.py:  470: printSegment: 📊 Side-by-Side Comparison
+   DEBUG: 2026-04-06 13:15:16,796:      pdf_renderer.py:  470: printSegment: | | 🛩️ Private Jet | ✈️ First Class |
+   DEBUG: 2026-04-06 13:15:16,922:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,922:      pdf_renderer.py:  470: printSegment: |---|---|---|
+   DEBUG: 2026-04-06 13:15:16,923:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,924:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,924:      pdf_renderer.py:  470: printSegment: Total Cost
+   DEBUG: 2026-04-06 13:15:16,925:      pdf_renderer.py:  470: printSegment:  | 
+   DEBUG: 2026-04-06 13:15:16,925:      pdf_renderer.py:  470: printSegment: ₹4.8 – 6.8 Cr
+   DEBUG: 2026-04-06 13:15:16,926:      pdf_renderer.py:  470: printSegment:  | 
+   DEBUG: 2026-04-06 13:15:16,927:      pdf_renderer.py:  470: printSegment: ₹2.1 – 3.0 Cr
+   DEBUG: 2026-04-06 13:15:16,927:      pdf_renderer.py:  470: printSegment:  |
+   DEBUG: 2026-04-06 13:15:16,928:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,929:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,929:      pdf_renderer.py:  470: printSegment: Cost Per Person
+   DEBUG: 2026-04-06 13:15:16,930:      pdf_renderer.py:  470: printSegment:  | ₹69L – 97L | ₹30L – 43L |
+   DEBUG: 2026-04-06 13:15:16,930:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,931:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,932:      pdf_renderer.py:  470: printSegment: Cost
+   DEBUG: 2026-04-06 13:15:16,933:      pdf_renderer.py:  470: printSegment: Per Day Per Person
+   DEBUG: 2026-04-06 13:15:16,933:      pdf_renderer.py:  470: printSegment:  | ₹3.4 – 4.9L | ₹1.5 – 2.2L |
+   DEBUG: 2026-04-06 13:15:16,934:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,934:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,935:      pdf_renderer.py:  470: printSegment: Privacy
+   DEBUG: 2026-04-06 13:15:16,936:      pdf_renderer.py:  470: printSegment:  | Absolute | Shared premium cabin |
+   DEBUG: 2026-04-06 13:15:16,937:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,938:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,938:      pdf_renderer.py:  470: printSegment: Flexibility
+   DEBUG: 2026-04-06 13:15:16,939:      pdf_renderer.py:  470: printSegment:  | Fly when YOU
+   DEBUG: 2026-04-06 13:15:16,940:      pdf_renderer.py:  470: printSegment: want | Airline schedule |
+   DEBUG: 2026-04-06 13:15:16,941:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,941:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,942:      pdf_renderer.py:  470: printSegment: The Flex
+   DEBUG: 2026-04-06 13:15:16,943:      pdf_renderer.py:  470: printSegment:  | 💀 Untouchable | Still incredible |
+   DEBUG: 2026-04-06 13:15:16,943:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,944:      pdf_renderer.py:  470: printSegment: | 
+   DEBUG: 2026-04-06 13:15:16,945:      pdf_renderer.py:  470: printSegment: Recommendation
+   DEBUG: 2026-04-06 13:15:16,946:      pdf_renderer.py:  470: printSegment:  | For the memory of a lifetime
+   DEBUG: 2026-04-06 13:15:16,947:      pdf_renderer.py:  470: printSegment: | For the smart-luxury approach |
+   DEBUG: 2026-04-06 13:15:16,948:      pdf_renderer.py:  470: printSegment: [
+   DEBUG: 2026-04-06 13:15:16,949:      pdf_renderer.py:  470: printSegment: !
+   DEBUG: 2026-04-06 13:15:16,949:      pdf_renderer.py:  470: printSegment: IMPORTANT
+   DEBUG: 2026-04-06 13:15:16,949:      pdf_renderer.py:  470: printSegment: ]
+   DEBUG: 2026-04-06 13:15:16,950:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,950:      pdf_renderer.py:  470: printSegment: The Realistic Sweet Spot:
+   DEBUG: 2026-04-06 13:15:16,950:      pdf_renderer.py:  470: printSegment:  Go 
+   DEBUG: 2026-04-06 13:15:16,951:      pdf_renderer.py:  470: printSegment: First Class
+   DEBUG: 2026-04-06 13:15:16,951:      pdf_renderer.py:  470: printSegment:  for international legs + 
+   DEBUG: 2026-04-06 13:15:16,952:      pdf_renderer.py:  470: printSegment: private
+   DEBUG: 2026-04-06 13:15:16,952:      pdf_renderer.py:  470: printSegment: jet/helicopter for domestic Japan hops
+   DEBUG: 2026-04-06 13:15:16,953:      pdf_renderer.py:  470: printSegment:  (Tokyo→Sapporo→Okinawa). This brings the total to roughly 
+   DEBUG: 2026-04-06 13:15:16,953:      pdf_renderer.py:  470: printSegment: ₹2.5 – 3.5
+   DEBUG: 2026-04-06 13:15:16,954:      pdf_renderer.py:  470: printSegment: Cr
+   DEBUG: 2026-04-06 13:15:16,955:      pdf_renderer.py:  470: printSegment:  while keeping the ultra-premium feel for everything that matters — which is the on-ground
+   DEBUG: 2026-04-06 13:15:16,956:      pdf_renderer.py:  470: printSegment: experience in Japan.
+   DEBUG: 2026-04-06 13:15:16,956:      pdf_renderer.py:  470: printSegment: ✅ Pre-Trip Checklist
+   DEBUG: 2026-04-06 13:15:16,957:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,958:      pdf_renderer.py:  470: printSegment: [
+   DEBUG: 2026-04-06 13:15:16,958:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,958:      pdf_renderer.py:  470: printSegment: ]
+   DEBUG: 2026-04-06 13:15:16,959:      pdf_renderer.py:  470: printSegment:  Japan Tourist Visa for all 7 (Indian passport: apply 3-4 weeks ahead)
+   DEBUG: 2026-04-06 13:15:16,959:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,960:      pdf_renderer.py:  470: printSegment: [
+   DEBUG: 2026-04-06 13:15:16,960:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,961:      pdf_renderer.py:  470: printSegment: ]
+   DEBUG: 2026-04-06 13:15:16,961:      pdf_renderer.py:  470: printSegment:  International Driving Permits (IDP) — multiple, as only 2-3 people will drive supercars
+   DEBUG: 2026-04-06 13:15:16,962:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,962:      pdf_renderer.py:  470: printSegment: [
+   DEBUG: 2026-04-06 13:15:16,962:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,963:      pdf_renderer.py:  470: printSegment: ]
+   DEBUG: 2026-04-06 13:15:16,963:      pdf_renderer.py:  470: printSegment:  Travel insurance (cover supercar CDW excess — important)
+   DEBUG: 2026-04-06 13:15:16,964:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,964:      pdf_renderer.py:  470: printSegment: [
+   DEBUG: 2026-04-06 13:15:16,965:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,965:      pdf_renderer.py:  470: printSegment: ]
+   DEBUG: 2026-04-06 13:15:16,966:      pdf_renderer.py:  470: printSegment:  Luxury goods shopping list (Japan tax-free saves 10-15% vs India/Dubai)
+   DEBUG: 2026-04-06 13:15:16,966:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,967:      pdf_renderer.py:  470: printSegment: [
+   DEBUG: 2026-04-06 13:15:16,967:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,968:      pdf_renderer.py:  470: printSegment: ]
+   DEBUG: 2026-04-06 13:15:16,969:      pdf_renderer.py:  470: printSegment:  Reserve restaurants 2-3 months in advance (Michelin spots book out fast)
+   DEBUG: 2026-04-06 13:15:16,969:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,969:      pdf_renderer.py:  470: printSegment: [
+   DEBUG: 2026-04-06 13:15:16,970:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,970:      pdf_renderer.py:  470: printSegment: ]
+   DEBUG: 2026-04-06 13:15:16,971:      pdf_renderer.py:  470: printSegment:  Private jet charter booking 4-6 weeks ahead (VistaJet/NetJets)
+   DEBUG: 2026-04-06 13:15:16,971:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,972:      pdf_renderer.py:  470: printSegment: [
+   DEBUG: 2026-04-06 13:15:16,972:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,973:      pdf_renderer.py:  470: printSegment: ]
+   DEBUG: 2026-04-06 13:15:16,973:      pdf_renderer.py:  470: printSegment:  JR Pass NOT needed (you
+   DEBUG: 2026-04-06 13:15:16,974:      pdf_renderer.py:  470: printSegment: '
+   DEBUG: 2026-04-06 13:15:16,974:      pdf_renderer.py:  470: printSegment: re driving/flying everywhere)
+   DEBUG: 2026-04-06 13:15:16,975:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,975:      pdf_renderer.py:  470: printSegment: [
+   DEBUG: 2026-04-06 13:15:16,976:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,976:      pdf_renderer.py:  470: printSegment: ]
+   DEBUG: 2026-04-06 13:15:16,977:      pdf_renderer.py:  470: printSegment:  Pocket WiFi / eSIM for the group
+   DEBUG: 2026-04-06 13:15:16,977:      pdf_renderer.py:  470: printSegment: l
+   DEBUG: 2026-04-06 13:15:16,978:      pdf_renderer.py:  470: printSegment: [
+   DEBUG: 2026-04-06 13:15:16,978:      pdf_renderer.py:  470: printSegment:  
+   DEBUG: 2026-04-06 13:15:16,979:      pdf_renderer.py:  470: printSegment: ]
+   DEBUG: 2026-04-06 13:15:16,979:      pdf_renderer.py:  470: printSegment:  Cash (Japan is still heavily cash-based, even at luxury spots)
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 0, [1, '🇯🇵 The Ultimate 20-Day Japan Ultra-Luxury Experience', 1, 68.0]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 1, [2, '7 People · Trivandrum → Japan → Trivandrum · Private Jet vs First Class', 1, 106.0]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 2, [2, '🗺️ Route Overview', 1, 151.60000000000002]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 3, [2, '✈️ FLIGHT OPTIONS: Private Jet vs First Class', 1, 365.20000000000005]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 4, [3, 'Option A: Private Jet (Gulfstream G650ER / Bombardier Global 7500)', 1, 398.40000000000003]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 5, [3, 'Option B: First Class Commercial', 1, 589.1999999999999]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 6, [3, 'Flight Cost Comparison', 2, 72.0]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 7, [2, '🏨 ACCOMMODATION — 5-Star Ultra-Luxury Resorts', 2, 167.20000000000002]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 8, [3, 'Province 1: TOKYO + HAKONE (Days 1–5)', 2, 200.40000000000003]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 9, [4, 'Days 1-3: Aman Tokyo (Otemachi)', 2, 228.80000000000004]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 10, [4, 'Days 4-5: Hakone Kowakien Ten-yu (Hakone)', 2, 324.80000000000007]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 11, [3, 'Province 2: KYOTO + OSAKA (Days 6–10)', 2, 451.20000000000005]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 12, [4, 'Days 6-8: The Ritz-Carlton Kyoto (Kamogawa River)', 2, 479.6]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 13, [4, 'Days 9-10: The St. Regis Osaka', 2, 575.6]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 14, [3, 'Province 3: HOKKAIDO (Days 11–15)', 2, 702.0]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 15, [4, 'Days 11-13: Zaborin Ryokan (Niseko/Hanazono)', 3, 74.0]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 16, [4, 'Days 14-15: Furano Natulux Hotel / Hoshino Resorts TOMAMU', 3, 170.0]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 17, [3, 'Province 4: OKINAWA (Days 16–20)', 3, 296.4]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 18, [4, 'Days 16-18: Hoshinoya Taketomi Island', 3, 324.79999999999995]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 19, [4, 'Days 19-20: The Ritz-Carlton Okinawa (Nago)', 3, 420.79999999999995]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 20, [3, 'Total Accommodation (20 Nights)', 3, 547.1999999999999]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 21, [2, '🏎️ SUPERCAR ', 3, 630.3999999999999]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 22, [3, 'The Fleet Strategy', 3, 663.5999999999998]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 23, [3, 'Province 1: Tokyo + Hakone (5 Days)', 4, 72.0]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 24, [3, 'Province 2: Kyoto + Osaka (5 Days)', 4, 226.8]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 25, [3, 'Province 3: Hokkaido (5 Days)', 4, 309.6]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 26, [3, 'Province 4: Okinawa (5 Days)', 4, 392.4]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 27, [3, 'Total Vehicle Rentals', 4, 475.19999999999993]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 28, [2, '📅 DAY-BY-DAY ITINERARY', 4, 606.3999999999999]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 29, [3, '🏙️ PROVINCE 1: TOKYO + HAKONE (Days 1–5)', 4, 639.5999999999998]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 30, [4, 'Day 1 — Arrival in Tokyo', 4, 667.9999999999998]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 31, [4, 'Day 2 — Tokyo Supercar Day', 5, 164.0]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 32, [4, 'Day 3 — Tokyo Culture + Night', 5, 296.0]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 33, [4, 'Day 4 — Tokyo → Hakone (Supercar Mountain Run)', 5, 404.0]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 34, [4, 'Day 5 — Hakone Exploration → Fly to Kyoto', 5, 560.0]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 35, [3, '⛩️ PROVINCE 2: KYOTO + OSAKA (Days 6–10)', 6, 98.4]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 36, [4, 'Day 6 — Kyoto Temples + Geisha District', 6, 126.80000000000001]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 37, [4, 'Day 7 — Kyoto Grand Tour', 6, 282.8]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 38, [4, 'Day 8 — Kyoto → Osaka', 6, 438.8]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 39, [4, 'Day 9 — Osaka Food + Culture Day', 6, 582.8]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 40, [4, 'Day 10 — Osaka → Fly to Hokkaido', 6, 690.8]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 41, [3, '🏔️ PROVINCE 3: HOKKAIDO (Days 11–15)', 7, 200.4]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 42, [4, 'Day 11 — Niseko Adventure Day', 7, 228.8]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 43, [4, 'Day 12 — Shakotan Peninsula Drive', 7, 360.8]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 44, [4, 'Day 13 — Niseko → Furano', 7, 492.8]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 45, [4, 'Day 14 — Hokkaido Wildlife + Nature', 7, 624.8]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 46, [4, 'Day 15 — Hokkaido → Fly to Okinawa', 8, 104.0]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 47, [3, '🏝️ PROVINCE 4: OKINAWA (Days 16–20)', 8, 272.4]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 48, [4, 'Day 16 — Taketomi Island Paradise', 8, 300.79999999999995]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 49, [4, 'Day 17 — Island Hopping', 8, 420.79999999999995]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 50, [4, 'Day 18 — Taketomi → Main Okinawa Island', 8, 552.8]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 51, [4, 'Day 19 — The Finale Day', 8, 684.8]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 52, [4, 'Day 20 — Departure', 9, 188.0]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 53, [2, '🍽️ DINING ', 9, 320.8]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 54, [2, '💰 THE GRAND TOTAL', 9, 456.40000000000003]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 55, [3, 'Option A: Private Jet Experience', 9, 489.6]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 56, [3, 'Option B: First Class Commercial', 9, 560.4]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 57, [2, '📊 Side-by-Side Comparison', 9, 643.5999999999999]
+   DEBUG: 2026-04-06 13:15:16,980:      pdf_renderer.py:   53: 58, [2, '✅ Pre-Trip Checklist', 10, 158.8]
